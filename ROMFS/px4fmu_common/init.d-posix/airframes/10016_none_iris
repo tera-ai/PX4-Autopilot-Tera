@@ -7,7 +7,17 @@
 
 . ${R}etc/init.d/rc.mc_defaults
 
+# Tera MODIFICATION: Set up multiple IMUs for EKF2_MULTI_IMU > 1 testing in SITL.
+param set SENS_MAG_MODE 0
+param set SENS_IMU_MODE 0
+param set EKF2_MULTI_IMU 3
+param set EKF2_MAG_TYPE 1
+param set EKF2_MAG_CHECK 0
+param set EKF2_DECL_TYPE 2
+param set EKF2_MAG_DECL 0
+param set EKF2_MULTI_MAG 1
 
+# Default to generic airframe, which is a quadrotor with 4 rotors in an X configuration.
 param set-default CA_AIRFRAME 0
 
 param set-default CA_ROTOR_COUNT 4
@@ -28,3 +38,5 @@ param set-default PWM_MAIN_FUNC1 101
 param set-default PWM_MAIN_FUNC2 102
 param set-default PWM_MAIN_FUNC3 103
 param set-default PWM_MAIN_FUNC4 104
+
+

@@ -786,15 +786,14 @@ void EKF2::Run()
 		UpdateFlowSample(ekf2_timestamps);
 #endif // CONFIG_EKF2_OPTICAL_FLOW
 #if defined(CONFIG_EKF2_GNSS)
-		UpdateGpsSample(ekf2_timestamps);
-#endif // CONFIG_EKF2_GNSS
-#if defined(CONFIG_EKF2_MAGNETOMETER)
 		// Tera MODIFICATION: Instance 1 = GPS-denied lane (takes external vision only)
 		// Instance 0 (and all others) = GPS-aided as normal
 		if (_instance != 1) {
 			UpdateGpsSample(ekf2_timestamps);
 		}
-		
+#endif // CONFIG_EKF2_GNSS
+#if defined(CONFIG_EKF2_MAGNETOMETER)
+		UpdateMagSample(ekf2_timestamps);
 #endif // CONFIG_EKF2_MAGNETOMETER
 #if defined(CONFIG_EKF2_RANGE_FINDER)
 		UpdateRangeSample(ekf2_timestamps);
