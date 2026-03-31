@@ -534,30 +534,28 @@ void SimulatorMavlink::handle_message_hil_sensor(const mavlink_message_t *msg)
 
 	update_sensors(now_us, imu);
 
+	// // Tera MODIFICATION: When the simulator sends a single HIL_SENSOR (id=0),
+	// // replicate the IMU data to additional instances so PX4's sensor module
+	// // registers multiple physical IMUs. This allows EKF2_MULTI_IMU > 1 to
+	// // actually spawn multiple EKF2 instances in SITL.
 
-
-	// Tera MODIFICATION: When the simulator sends a single HIL_SENSOR (id=0),
-	// replicate the IMU data to additional instances so PX4's sensor module
-	// registers multiple physical IMUs. This allows EKF2_MULTI_IMU > 1 to
-	// actually spawn multiple EKF2 instances in SITL.
-
-	// The header already declares 3 PX4Accelerometer and 3 PX4Gyroscope objects
-	// with unique device_ids on separate simulated buses (BUS 1/2/3).
-	// We just need to feed them data — update_sensors() routes by sensors.id.
+	// // The header already declares 3 PX4Accelerometer and 3 PX4Gyroscope objects
+	// // with unique device_ids on separate simulated buses (BUS 1/2/3).
+	// // We just need to feed them data — update_sensors() routes by sensors.id.
 
 
 
-	const uint32_t imu_only_mask = static_cast<uint32_t>(SensorSource::ACCEL)
-                             | static_cast<uint32_t>(SensorSource::GYRO);
+	// const uint32_t imu_only_mask = static_cast<uint32_t>(SensorSource::ACCEL)
+        //                      | static_cast<uint32_t>(SensorSource::GYRO);
 
-	if (imu.id == 0) {
-		for (uint8_t extra_id = 1; extra_id < ACCEL_COUNT_MAX; extra_id++) {
-			mavlink_hil_sensor_t imu_copy = imu;
-			imu_copy.id = extra_id;
-			imu_copy.fields_updated = imu.fields_updated & imu_only_mask;
-			update_sensors(now_us, imu_copy);
-		}
-	}
+	// if (imu.id == 0) {
+	// 	for (uint8_t extra_id = 1; extra_id < ACCEL_COUNT_MAX; extra_id++) {
+	// 		mavlink_hil_sensor_t imu_copy = imu;
+	// 		imu_copy.id = extra_id;
+	// 		imu_copy.fields_updated = imu.fields_updated & imu_only_mask;
+	// 		update_sensors(now_us, imu_copy);
+	// 	}
+	// }
 
 	if (imu.id == 0) {
 #if defined(ENABLE_LOCKSTEP_SCHEDULER)
