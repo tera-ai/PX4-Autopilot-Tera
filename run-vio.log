@@ -1,0 +1,1965 @@
+-- PX4_GIT_TAG: v1.17.0-alpha1-1232-gf573dec0d9
+-- PX4 config file: /root/PX4-Autopilot/boards/px4/sitl/default.px4board
+-- Building with uorb publisher rules support
+-- Building without lockstep for replay
+-- PLATFORM posix
+-- ROMFSROOT px4fmu_common
+-- TESTING y
+-- ETHERNET y
+-- ROOT_PATH .
+-- PARAM_FILE /fs/mtd_params
+-- PX4 config: px4_sitl_default
+-- PX4 platform: posix
+-- PX4 lockstep: disabled
+-- cmake build type: RelWithDebInfo
+-- Could NOT find gz-transport (missing: gz-transport_DIR)
+-- Gazebo simulation bridge module disabled: missing dependencies
+-- Could NOT find Protobuf (missing: Protobuf_LIBRARIES Protobuf_INCLUDE_DIR)
+-- Could NOT find gz-transport (missing: gz-transport_DIR)
+-- Could NOT find gz-sim (missing: gz-sim_DIR)
+-- Could NOT find gz-sensors (missing: gz-sensors_DIR)
+-- Could NOT find gz-plugin (missing: gz-plugin_DIR)
+-- Could NOT find Java (missing: Java_JAVA_EXECUTABLE Java_JAR_EXECUTABLE Java_JAVAC_EXECUTABLE Java_JAVAH_EXECUTABLE Java_JAVADOC_EXECUTABLE)
+-- ROMFS: ROMFS/px4fmu_common
+Architecture:  amd64
+==> CPACK_INSTALL_PREFIX = @DEB_INSTALL_PREFIX@
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /root/PX4-Autopilot/build/px4_sitl_default_replay
+[  0%] Built target ver_gen
+[  0%] Built target events_header
+[  0%] Built target parameters_xml
+[  0%] Built target uorb_headers
+Consolidate compiler generated dependencies of target drivers_board
+[  0%] Built target flighttasks_generated
+[  0%] Built target drivers_board
+[  0%] Built target actuators_json
+[  0%] Built target output_functions_header
+Consolidate compiler generated dependencies of target mode_util
+Consolidate compiler generated dependencies of target bias_estimator
+[  0%] Built target git_gps_devices
+Consolidate compiler generated dependencies of target yaw_estimator
+[  0%] Built target mode_util
+[  0%] Built target yaw_estimator
+[  0%] Built target bias_estimator
+[  0%] Built target git_mavlink_v2
+[  0%] Built target git_micro_xrce_dds_client
+[  0%] Built target topic_bridge_files
+[  0%] Built target uorb_ucdr_headers
+Consolidate compiler generated dependencies of target geo
+Consolidate compiler generated dependencies of target perf
+[  0%] Built target events_json
+[  0%] Built target geo
+[  0%] Built target perf
+Consolidate compiler generated dependencies of target tinybson
+Consolidate compiler generated dependencies of target lat_lon_alt
+[  1%] Built target tinybson
+Consolidate compiler generated dependencies of target work_queue
+[  1%] Built target lat_lon_alt
+Consolidate compiler generated dependencies of target version
+[  2%] Built target work_queue
+[  2%] Built target version
+Consolidate compiler generated dependencies of target wind_estimator
+Consolidate compiler generated dependencies of target world_magnetic_model
+Consolidate compiler generated dependencies of target output_predictor
+[  2%] Built target wind_estimator
+[  2%] Built target world_magnetic_model
+[  3%] Built target output_predictor
+[  4%] Built target mavlink_c_generate_uavionix
+[  4%] Built target component_general_json
+[  5%] Built target libmicroxrceddsclient_project
+Consolidate compiler generated dependencies of target parameters
+[  5%] Built target mavlink_c_generate
+[  5%] Built target parameters
+[  5%] Built target romfs_gen_files_target
+Consolidate compiler generated dependencies of target px4_work_queue
+[  6%] Built target px4_work_queue
+Consolidate compiler generated dependencies of target px4_platform
+[  7%] Built target px4_platform
+Consolidate compiler generated dependencies of target px4_daemon
+[  8%] Built target px4_daemon
+Consolidate compiler generated dependencies of target uorb_msgs
+Consolidate compiler generated dependencies of target px4_layer
+[ 10%] Built target px4_layer
+Consolidate compiler generated dependencies of target atmosphere
+Consolidate compiler generated dependencies of target adsb
+Consolidate compiler generated dependencies of target battery
+[ 33%] Built target uorb_msgs
+[ 34%] Built target atmosphere
+[ 34%] Built target adsb
+[ 34%] Built target battery
+Consolidate compiler generated dependencies of target events
+Consolidate compiler generated dependencies of target heatshrink
+Consolidate compiler generated dependencies of target cdev
+Consolidate compiler generated dependencies of target systemlib
+[ 34%] Built target heatshrink
+[ 34%] Built target events
+[ 34%] Built target cdev
+[ 34%] Built target systemlib
+Consolidate compiler generated dependencies of target circuit_breaker
+Consolidate compiler generated dependencies of target mathlib
+Consolidate compiler generated dependencies of target conversion
+[ 35%] Built target circuit_breaker
+Consolidate compiler generated dependencies of target controllib
+[ 35%] Built target mathlib
+[ 35%] Built target conversion
+Consolidate compiler generated dependencies of target dataman_client
+[ 36%] Built target controllib
+Consolidate compiler generated dependencies of target gnss
+Consolidate compiler generated dependencies of target hysteresis
+[ 36%] Built target dataman_client
+Consolidate compiler generated dependencies of target mixer_module
+[ 36%] Built target gnss
+[ 37%] Built target hysteresis
+Consolidate compiler generated dependencies of target motion_planning
+Consolidate compiler generated dependencies of target npfg
+[ 38%] Built target mixer_module
+Consolidate compiler generated dependencies of target performance_model
+[ 40%] Built target motion_planning
+[ 40%] Built target npfg
+Consolidate compiler generated dependencies of target PID
+[ 40%] Built target performance_model
+Consolidate compiler generated dependencies of target pure_pursuit
+Consolidate compiler generated dependencies of target RateControl
+[ 40%] Built target PID
+Consolidate compiler generated dependencies of target rc
+[ 40%] Built target pure_pursuit
+Consolidate compiler generated dependencies of target ringbuffer
+[ 40%] Built target RateControl
+[ 41%] Built target rc
+Consolidate compiler generated dependencies of target rover_control
+[ 41%] Built target ringbuffer
+Consolidate compiler generated dependencies of target rtl_time_estimator
+[ 41%] Built target rover_control
+Consolidate compiler generated dependencies of target sensor_calibration
+Consolidate compiler generated dependencies of target SlewRate
+[ 41%] Built target rtl_time_estimator
+Consolidate compiler generated dependencies of target Sticks
+[ 41%] Built target SlewRate
+[ 41%] Built target sensor_calibration
+Consolidate compiler generated dependencies of target StickYaw
+[ 41%] Built target Sticks
+Consolidate compiler generated dependencies of target SystemIdentification
+[ 42%] Built target StickYaw
+Consolidate compiler generated dependencies of target tecs
+Consolidate compiler generated dependencies of target timesync
+[ 42%] Built target SystemIdentification
+Consolidate compiler generated dependencies of target tunes
+[ 42%] Built target tecs
+[ 42%] Built target timesync
+Consolidate compiler generated dependencies of target variable_length_ringbuffer
+[ 42%] Built target tunes
+Consolidate compiler generated dependencies of target WeatherVane
+Consolidate compiler generated dependencies of target arch_tone_alarm
+[ 43%] Built target variable_length_ringbuffer
+Consolidate compiler generated dependencies of target message_display
+[ 43%] Built target WeatherVane
+[ 43%] Built target arch_tone_alarm
+Consolidate compiler generated dependencies of target ArmAuthorization
+[ 43%] Built target message_display
+Consolidate compiler generated dependencies of target failsafe
+[ 43%] Built target ArmAuthorization
+Consolidate compiler generated dependencies of target failure_detector
+[ 43%] Built target failsafe
+Consolidate compiler generated dependencies of target MulticopterThrowLaunch
+[ 43%] Built target failure_detector
+Consolidate compiler generated dependencies of target FlightTask
+[ 44%] Built target MulticopterThrowLaunch
+Consolidate compiler generated dependencies of target follow_target_estimator
+[ 45%] Built target FlightTask
+Consolidate compiler generated dependencies of target launchdetection
+[ 45%] Built target follow_target_estimator
+Consolidate compiler generated dependencies of target health_and_arming_checks
+Consolidate compiler generated dependencies of target runway_takeoff
+[ 45%] Built target launchdetection
+Consolidate compiler generated dependencies of target figure_eight
+[ 46%] Built target runway_takeoff
+[ 50%] Built target health_and_arming_checks
+Consolidate compiler generated dependencies of target AttitudeControl
+[ 51%] Built target figure_eight
+Consolidate compiler generated dependencies of target zero_order_hover_thrust_ekf
+Consolidate compiler generated dependencies of target GotoControl
+[ 51%] Built target AttitudeControl
+[ 52%] Built target zero_order_hover_thrust_ekf
+Consolidate compiler generated dependencies of target PositionControl
+[ 52%] Built target GotoControl
+Consolidate compiler generated dependencies of target Takeoff
+[ 52%] Built target PositionControl
+Consolidate compiler generated dependencies of target geofence_breach_avoidance
+Consolidate compiler generated dependencies of target AckermannActControl
+[ 52%] Built target Takeoff
+Consolidate compiler generated dependencies of target AckermannRateControl
+[ 52%] Built target geofence_breach_avoidance
+[ 52%] Built target AckermannActControl
+Consolidate compiler generated dependencies of target AckermannAttControl
+Consolidate compiler generated dependencies of target AckermannSpeedControl
+[ 52%] Built target AckermannRateControl
+Consolidate compiler generated dependencies of target AckermannPosControl
+[ 52%] Built target AckermannAttControl
+Consolidate compiler generated dependencies of target AckermannAutoMode
+[ 52%] Built target AckermannSpeedControl
+[ 53%] Built target AckermannPosControl
+Consolidate compiler generated dependencies of target AckermannManualMode
+Consolidate compiler generated dependencies of target AckermannOffboardMode
+[ 53%] Built target AckermannAutoMode
+Consolidate compiler generated dependencies of target DifferentialActControl
+[ 53%] Built target AckermannManualMode
+Consolidate compiler generated dependencies of target DifferentialRateControl
+[ 53%] Built target DifferentialActControl
+[ 53%] Built target AckermannOffboardMode
+Consolidate compiler generated dependencies of target DifferentialAttControl
+[ 53%] Built target DifferentialRateControl
+Consolidate compiler generated dependencies of target DifferentialPosControl
+Consolidate compiler generated dependencies of target DifferentialSpeedControl
+[ 53%] Built target DifferentialAttControl
+Consolidate compiler generated dependencies of target DifferentialAutoMode
+[ 53%] Built target DifferentialPosControl
+[ 53%] Built target DifferentialSpeedControl
+Consolidate compiler generated dependencies of target DifferentialManualMode
+[ 53%] Built target DifferentialAutoMode
+Consolidate compiler generated dependencies of target DifferentialOffboardMode
+[ 54%] Built target DifferentialManualMode
+Consolidate compiler generated dependencies of target MecanumActControl
+Consolidate compiler generated dependencies of target MecanumRateControl
+[ 54%] Built target MecanumActControl
+[ 54%] Built target DifferentialOffboardMode
+Consolidate compiler generated dependencies of target MecanumAttControl
+Consolidate compiler generated dependencies of target MecanumSpeedControl
+[ 54%] Built target MecanumRateControl
+[ 54%] Built target MecanumAttControl
+Consolidate compiler generated dependencies of target MecanumPosControl
+Consolidate compiler generated dependencies of target MecanumAutoMode
+Consolidate compiler generated dependencies of target MecanumManualMode
+[ 54%] Built target MecanumSpeedControl
+[ 54%] Built target MecanumPosControl
+[ 55%] Built target MecanumAutoMode
+Consolidate compiler generated dependencies of target MecanumOffboardMode
+Consolidate compiler generated dependencies of target data_validator
+[ 55%] Built target MecanumManualMode
+Consolidate compiler generated dependencies of target vehicle_acceleration
+[ 55%] Built target MecanumOffboardMode
+[ 55%] Built target data_validator
+Consolidate compiler generated dependencies of target vehicle_imu
+[ 55%] Built target vehicle_acceleration
+Consolidate compiler generated dependencies of target vehicle_angular_velocity
+[ 55%] Built target vehicle_imu
+Consolidate compiler generated dependencies of target vehicle_gps_position
+Consolidate compiler generated dependencies of target vehicle_magnetometer
+[ 55%] Built target vehicle_angular_velocity
+Consolidate compiler generated dependencies of target vehicle_optical_flow
+[ 56%] Built target vehicle_gps_position
+[ 56%] Built target vehicle_magnetometer
+Consolidate compiler generated dependencies of target airspeed
+[ 56%] Built target vehicle_optical_flow
+[ 56%] Built target airspeed
+Consolidate compiler generated dependencies of target CollisionPrevention
+Consolidate compiler generated dependencies of target uORB
+Consolidate compiler generated dependencies of target ControlAllocation
+[ 57%] Built target CollisionPrevention
+[ 58%] Built target uORB
+Consolidate compiler generated dependencies of target ActuatorEffectiveness
+[ 58%] Built target ControlAllocation
+[ 58%] Built target ActuatorEffectiveness
+Consolidate compiler generated dependencies of target drivers_accelerometer
+Consolidate compiler generated dependencies of target drivers_gyroscope
+Consolidate compiler generated dependencies of target drivers_magnetometer
+Consolidate compiler generated dependencies of target lib__rc__rc_tests
+[ 58%] Built target drivers_gyroscope
+[ 60%] Built target drivers_accelerometer
+[ 60%] Built target drivers_magnetometer
+[ 60%] Built target lib__rc__rc_tests
+Consolidate compiler generated dependencies of target modules__uORB__uORB_tests
+Consolidate compiler generated dependencies of target drivers__camera_trigger
+Consolidate compiler generated dependencies of target lib__work_queue__test__wqueue_test
+Consolidate compiler generated dependencies of target driver__septentrio
+[ 60%] Built target modules__uORB__uORB_tests
+[ 60%] Built target lib__work_queue__test__wqueue_test
+[ 60%] Built target drivers__camera_trigger
+[ 61%] Built target driver__septentrio
+Consolidate compiler generated dependencies of target drivers__osd__msp_osd
+Consolidate compiler generated dependencies of target drivers__gps
+Consolidate compiler generated dependencies of target drivers__tone_alarm
+Consolidate compiler generated dependencies of target modules__airship_att_control
+[ 61%] Built target drivers__osd__msp_osd
+[ 62%] Built target drivers__tone_alarm
+[ 62%] Built target drivers__gps
+[ 62%] Built target modules__airship_att_control
+Consolidate compiler generated dependencies of target modules__airspeed_selector
+Consolidate compiler generated dependencies of target modules__attitude_estimator_q
+Consolidate compiler generated dependencies of target modules__camera_feedback
+[ 62%] Built target modules__airspeed_selector
+[ 63%] Built target modules__attitude_estimator_q
+[ 63%] Built target modules__camera_feedback
+Consolidate compiler generated dependencies of target modules__commander
+Consolidate compiler generated dependencies of target modules__dataman
+Consolidate compiler generated dependencies of target VehicleActuatorEffectiveness
+[ 64%] Built target modules__commander
+[ 64%] Built target modules__dataman
+[ 66%] Built target VehicleActuatorEffectiveness
+Consolidate compiler generated dependencies of target FlightTaskUtility
+Consolidate compiler generated dependencies of target modules__events
+Consolidate compiler generated dependencies of target FlightTaskFailsafe
+[ 66%] Built target FlightTaskUtility
+[ 67%] Built target modules__events
+[ 67%] Built target FlightTaskFailsafe
+Consolidate compiler generated dependencies of target modules__ekf2
+Consolidate compiler generated dependencies of target modules__fw_att_control
+Consolidate compiler generated dependencies of target fw_autotune_attitude_control
+Consolidate compiler generated dependencies of target modules__fw_lateral_longitudinal_control
+[ 71%] Built target modules__ekf2
+[ 71%] Built target modules__fw_att_control
+[ 71%] Built target modules__fw_lateral_longitudinal_control
+[ 71%] Built target fw_autotune_attitude_control
+Consolidate compiler generated dependencies of target modules__fw_mode_manager
+Consolidate compiler generated dependencies of target modules__fw_rate_control
+Consolidate compiler generated dependencies of target modules__gyro_calibration
+Consolidate compiler generated dependencies of target drivers__gimbal
+[ 71%] Built target modules__fw_mode_manager
+[ 71%] Built target modules__fw_rate_control
+[ 72%] Built target modules__gyro_calibration
+[ 72%] Built target drivers__gimbal
+Consolidate compiler generated dependencies of target modules__landing_target_estimator
+Consolidate compiler generated dependencies of target modules__gyro_fft
+Consolidate compiler generated dependencies of target modules__land_detector
+Consolidate compiler generated dependencies of target modules__load_mon
+[ 73%] Built target modules__landing_target_estimator
+[ 74%] Built target modules__gyro_fft
+[ 74%] Built target modules__load_mon
+[ 74%] Built target modules__land_detector
+Consolidate compiler generated dependencies of target modules__mag_bias_estimator
+Consolidate compiler generated dependencies of target modules__manual_control
+Consolidate compiler generated dependencies of target modules__logger
+Consolidate compiler generated dependencies of target modules__local_position_estimator
+[ 75%] Built target modules__mag_bias_estimator
+[ 75%] Built target modules__manual_control
+[ 75%] Built target modules__logger
+[ 76%] Built target modules__local_position_estimator
+Consolidate compiler generated dependencies of target modules__mc_att_control
+Consolidate compiler generated dependencies of target mc_autotune_attitude_control
+Consolidate compiler generated dependencies of target modules__mc_hover_thrust_estimator
+[ 76%] Built target mc_autotune_attitude_control
+[ 76%] Built target modules__mc_att_control
+[ 76%] Built target modules__mc_hover_thrust_estimator
+Consolidate compiler generated dependencies of target modules__mc_pos_control
+Consolidate compiler generated dependencies of target modules__mc_rate_control
+Consolidate compiler generated dependencies of target mission_feasibility_checker
+[ 76%] Built target modules__mc_rate_control
+Consolidate compiler generated dependencies of target modules__mavlink
+[ 76%] Built target modules__mc_pos_control
+[ 76%] Built target mission_feasibility_checker
+Consolidate compiler generated dependencies of target modules__payload_deliverer
+Consolidate compiler generated dependencies of target modules__rc_update
+[ 78%] Built target modules__mavlink
+Consolidate compiler generated dependencies of target modules__replay
+[ 78%] Built target modules__payload_deliverer
+[ 78%] Built target modules__rc_update
+[ 80%] Built target modules__replay
+Consolidate compiler generated dependencies of target modules__rover_ackermann
+Consolidate compiler generated dependencies of target modules__rover_differential
+Consolidate compiler generated dependencies of target modules__rover_mecanum
+Consolidate compiler generated dependencies of target vehicle_air_data
+[ 80%] Built target modules__rover_mecanum
+[ 80%] Built target modules__rover_ackermann
+[ 80%] Built target modules__rover_differential
+[ 80%] Built target vehicle_air_data
+Consolidate compiler generated dependencies of target modules__simulation__pwm_out_sim
+Consolidate compiler generated dependencies of target modules__simulation__battery_simulator
+Consolidate compiler generated dependencies of target modules__simulation__sensor_agp_sim
+Consolidate compiler generated dependencies of target modules__simulation__sensor_airspeed_sim
+[ 80%] Built target modules__simulation__battery_simulator
+[ 80%] Built target modules__simulation__pwm_out_sim
+[ 80%] Built target modules__simulation__sensor_agp_sim
+Consolidate compiler generated dependencies of target modules__simulation__sensor_baro_sim
+[ 80%] Built target modules__simulation__sensor_airspeed_sim
+Consolidate compiler generated dependencies of target modules__simulation__sensor_gps_sim
+Consolidate compiler generated dependencies of target modules__simulation__senosr_mag_sim
+[ 81%] Built target modules__simulation__sensor_baro_sim
+[ 81%] Built target modules__simulation__sensor_gps_sim
+[ 81%] Built target modules__simulation__senosr_mag_sim
+Consolidate compiler generated dependencies of target modules__simulation__simulator_mavlink
+Consolidate compiler generated dependencies of target modules__simulation__simulator_sih
+Consolidate compiler generated dependencies of target modules__simulation__system_power_simulator
+[ 81%] Built target modules__simulation__simulator_mavlink
+[ 81%] Built target modules__simulation__system_power_simulator
+Consolidate compiler generated dependencies of target modules__temperature_compensation
+[ 81%] Built target modules__simulation__simulator_sih
+Consolidate compiler generated dependencies of target modules__uuv_att_control
+Consolidate compiler generated dependencies of target modules__uuv_pos_control
+[ 82%] Built target modules__temperature_compensation
+Consolidate compiler generated dependencies of target modules__uxrce_dds_client
+[ 82%] Built target modules__uuv_att_control
+[ 83%] Built target modules__uuv_pos_control
+[ 83%] Built target modules__uxrce_dds_client
+Consolidate compiler generated dependencies of target modules__vtol_att_control
+Consolidate compiler generated dependencies of target systemcmds__actuator_test
+Consolidate compiler generated dependencies of target systemcmds__bsondump
+Consolidate compiler generated dependencies of target systemcmds__dyn
+[ 83%] Built target modules__vtol_att_control
+[ 83%] Built target systemcmds__actuator_test
+[ 83%] Built target systemcmds__bsondump
+[ 84%] Built target systemcmds__dyn
+Consolidate compiler generated dependencies of target systemcmds__failure
+Consolidate compiler generated dependencies of target systemcmds__led_control
+Consolidate compiler generated dependencies of target systemcmds__param
+Consolidate compiler generated dependencies of target systemcmds__perf
+[ 84%] Built target systemcmds__led_control
+[ 84%] Built target systemcmds__param
+[ 84%] Built target systemcmds__failure
+[ 84%] Built target systemcmds__perf
+Consolidate compiler generated dependencies of target systemcmds__sd_bench
+Consolidate compiler generated dependencies of target systemcmds__shutdown
+Consolidate compiler generated dependencies of target systemcmds__system_time
+[ 84%] Built target systemcmds__sd_bench
+[ 85%] Built target systemcmds__shutdown
+[ 85%] Built target systemcmds__system_time
+Consolidate compiler generated dependencies of target systemcmds__tests
+Consolidate compiler generated dependencies of target systemcmds__topic_listener
+Consolidate compiler generated dependencies of target systemcmds__tests__hrt_test
+Consolidate compiler generated dependencies of target systemcmds__tune_control
+[ 85%] Built target systemcmds__topic_listener
+[ 86%] Built target systemcmds__tests__hrt_test
+[ 88%] Built target systemcmds__tests
+[ 88%] Built target systemcmds__tune_control
+Consolidate compiler generated dependencies of target systemcmds__uorb
+Consolidate compiler generated dependencies of target systemcmds__work_queue
+Consolidate compiler generated dependencies of target systemcmds__ver
+Consolidate compiler generated dependencies of target modules__fake_gps
+[ 88%] Built target systemcmds__uorb
+[ 90%] Built target systemcmds__ver
+[ 90%] Built target systemcmds__work_queue
+[ 90%] Built target modules__fake_gps
+Consolidate compiler generated dependencies of target modules__fake_imu
+Consolidate compiler generated dependencies of target examples__hello
+Consolidate compiler generated dependencies of target examples__fake_magnetometer
+Consolidate compiler generated dependencies of target examples__px4_mavlink_debug
+[ 90%] Built target modules__fake_imu
+[ 90%] Built target examples__hello
+[ 90%] Built target examples__fake_magnetometer
+[ 90%] Built target examples__px4_mavlink_debug
+Consolidate compiler generated dependencies of target examples__px4_simple_app
+Consolidate compiler generated dependencies of target lib__cdev__test__cdev_test
+Consolidate compiler generated dependencies of target examples__work_item
+Consolidate compiler generated dependencies of target lib__controllib__controllib_test
+[ 91%] Built target examples__px4_simple_app
+[ 91%] Built target examples__work_item
+[ 91%] Built target lib__cdev__test__cdev_test
+[ 92%] Built target lib__controllib__controllib_test
+Consolidate compiler generated dependencies of target modules__control_allocator
+Consolidate compiler generated dependencies of target FlightTaskAuto
+Consolidate compiler generated dependencies of target FlightTaskDescend
+Consolidate compiler generated dependencies of target FlightTaskManualAltitude
+[ 93%] Built target modules__control_allocator
+[ 93%] Built target FlightTaskAuto
+[ 93%] Built target FlightTaskDescend
+[ 93%] Built target FlightTaskManualAltitude
+Consolidate compiler generated dependencies of target FlightTaskTransition
+Consolidate compiler generated dependencies of target modules__sensors
+Consolidate compiler generated dependencies of target FlightTaskManualAltitudeSmoothVel
+[ 94%] Built target FlightTaskTransition
+[ 95%] Built target modules__sensors
+[ 95%] Built target FlightTaskManualAltitudeSmoothVel
+Consolidate compiler generated dependencies of target modules__navigator
+Consolidate compiler generated dependencies of target FlightTaskManualPosition
+Consolidate compiler generated dependencies of target FlightTaskAutoFollowTarget
+Consolidate compiler generated dependencies of target FlightTaskManualAcceleration
+[ 95%] Built target FlightTaskManualPosition
+[ 97%] Built target modules__navigator
+[ 98%] Built target FlightTaskManualAcceleration
+[ 98%] Built target FlightTaskAutoFollowTarget
+Consolidate compiler generated dependencies of target FlightTaskAltitudeCruise
+Consolidate compiler generated dependencies of target FlightTaskOrbit
+[ 98%] Built target FlightTaskAltitudeCruise
+Consolidate compiler generated dependencies of target FlightTaskManualAccelerationSlow
+[ 98%] Built target FlightTaskOrbit
+[ 98%] Built target FlightTaskManualAccelerationSlow
+Consolidate compiler generated dependencies of target modules__flight_mode_manager
+[100%] Built target modules__flight_mode_manager
+Consolidate compiler generated dependencies of target px4
+[100%] Built target px4
+ERROR [px4] mlockall() failed! errno: 12 (Cannot allocate memory)
+ERROR [uORB] Failed to read publisher rules file ./orb_publisher.rules (No such file or directory)
+
+______  __   __    ___
+| ___ \ \ \ / /   /   |
+| |_/ /  \ V /   / /| |
+|  __/   /   \  / /_| |
+| |     / /^\ \ \___  |
+\_|     \/   \/     |_/
+
+px4 starting.
+
+INFO  [px4] startup script: /bin/sh etc/init.d-posix/rcS 0
+  SDLOG_DIRS_MAX: curr: 0 -> new: 7
+  SDLOG_PROFILE: curr: 1 -> new: 3
+INFO  [replay] using replay log file: /root/tera-system1/px4-logs/log_207_2026-3-10-11-37-10.ulg
+INFO  [replay] Applying params from ULog file...
+INFO  [replay] Applying override params from ./replay_params.txt...
+WARN  [replay] Setting EKF2_GPS_CTRL (INT32) 7 -> 0
+WARN  [replay] Setting EKF2_HGT_REF (INT32) 1 -> 0
+WARN  [replay] Setting EKF2_MULTI_IMU (INT32) 3 -> 0
+INFO  [ekf2] replay mode enabled
+WARN  [ekf2] EKF2_MULTI_IMU limited 0 -> 1
+INFO  [logger] logger started (mode=all)
+INFO  [logger] Start file log (type: full)
+INFO  [logger] [logger] ./log/2026-04-02/18_16_21_replayed.ulg
+INFO  [logger] Opened full log file: ./log/2026-04-02/18_16_21_replayed.ulg
+INFO  [replay] Ekf2 replay mode
+INFO  [replay] Applying params from ULog file...
+INFO  [px4] Startup script returned successfully
+pxh> INFO  [replay] Applying override params from ./replay_params.txt...
+WARN  [replay] Setting EKF2_GPS_CTRL (INT32) 7 -> 0
+WARN  [replay] Setting EKF2_HGT_REF (INT32) 1 -> 0
+WARN  [replay] Setting EKF2_MULTI_IMU (INT32) 3 -> 0
+INFO  [replay] Replay in progress...
+ERROR [uORB] logic error
+ERROR [replay] Formats for actuator_armed don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - bool armed
+WARN  [replay]  - bool prearmed
+WARN  [replay]  - bool ready_to_arm
+WARN  [replay]  - bool lockdown
+ERROR [replay]  - bool kill
+ERROR [replay]  - bool termination
+WARN  [replay]  - bool in_esc_calibration_mode
+WARN  [replay]  - uint8_t[1] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;bool armed;bool prearmed;bool ready_to_arm;bool lockdown;bool manual_lockd
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - bool armed
+WARN  [replay]  - bool prearmed
+WARN  [replay]  - bool ready_to_arm
+WARN  [replay]  - bool lockdown
+ERROR [replay]  - bool manual_lockdown
+ERROR [replay]  - bool force_failsafe
+WARN  [replay]  - bool in_esc_calibration_mode
+WARN  [replay]  - uint8_t[1] _padding0
+ERROR [replay] Formats for airspeed_validated don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float indicated_airspeed_m_s
+WARN  [replay]  - float calibrated_airspeed_m_s
+WARN  [replay]  - float true_airspeed_m_s
+WARN  [replay]  - float calibrated_ground_minus_wind_m_s
+ERROR [replay]  - float calibraded_airspeed_synth_m_s
+WARN  [replay]  - float airspeed_derivative_filtered
+WARN  [replay]  - float throttle_filtered
+WARN  [replay]  - float pitch_filtered
+ERROR [replay]  - int8_t airspeed_source
+ERROR [replay]  - uint8_t[7] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;float indicated_airspeed_m_s;float calibrated_airspeed_m_s;float true_airs
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float indicated_airspeed_m_s
+WARN  [replay]  - float calibrated_airspeed_m_s
+WARN  [replay]  - float true_airspeed_m_s
+WARN  [replay]  - float calibrated_ground_minus_wind_m_s
+ERROR [replay]  - float true_ground_minus_wind_m_s
+WARN  [replay]  - float airspeed_derivative_filtered
+WARN  [replay]  - float throttle_filtered
+WARN  [replay]  - float pitch_filtered
+ERROR [replay]  - bool airspeed_sensor_measurement_valid
+ERROR [replay]  - int8_t selected_airspeed_index
+ERROR [replay]  - uint8_t[6] _padding0
+ERROR [replay] Formats for config_overrides don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - int16_t defer_failsafes_timeout_s
+WARN  [replay]  - bool disable_auto_disarm
+WARN  [replay]  - bool defer_failsafes
+ERROR [replay]  - bool disable_auto_set_home
+WARN  [replay]  - int8_t source_type
+WARN  [replay]  - uint8_t source_id
+ERROR [replay]  - uint8_t[1] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;int16_t defer_failsafes_timeout_s;bool disable_auto_disarm;bool defer_fail
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - int16_t defer_failsafes_timeout_s
+WARN  [replay]  - bool disable_auto_disarm
+WARN  [replay]  - bool defer_failsafes
+WARN  [replay]  - int8_t source_type
+WARN  [replay]  - uint8_t source_id
+ERROR [replay]  - uint8_t[2] _padding0
+ERROR [replay] Formats for esc_status don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint16_t counter
+ERROR [replay]  - uint16_t esc_online_flags
+ERROR [replay]  - uint16_t esc_armed_flags
+WARN  [replay]  - uint8_t esc_count
+WARN  [replay]  - uint8_t esc_connectiontype
+ERROR [replay]  - esc_report[12] esc
+WARN  [replay]  File format    : uint64_t timestamp;uint16_t counter;uint8_t esc_count;uint8_t esc_connectiontype;uint8_t esc_
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint16_t counter
+WARN  [replay]  - uint8_t esc_count
+WARN  [replay]  - uint8_t esc_connectiontype
+ERROR [replay]  - uint8_t esc_online_flags
+ERROR [replay]  - uint8_t esc_armed_flags
+ERROR [replay]  - uint8_t[2] _padding0
+ERROR [replay]  - esc_report[8] esc
+ERROR [replay] Formats for failure_detector_status don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float imbalanced_prop_metric
+WARN  [replay]  - uint16_t motor_failure_mask
+ERROR [replay]  - uint16_t motor_stop_mask
+WARN  [replay]  - bool fd_roll
+WARN  [replay]  - bool fd_pitch
+WARN  [replay]  - bool fd_alt
+WARN  [replay]  - bool fd_ext
+WARN  [replay]  - bool fd_arm_escs
+WARN  [replay]  - bool fd_battery
+WARN  [replay]  - bool fd_imbalanced_prop
+WARN  [replay]  - bool fd_motor
+WARN  [replay]  File format    : uint64_t timestamp;float imbalanced_prop_metric;uint16_t motor_failure_mask;bool fd_roll;bool
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float imbalanced_prop_metric
+WARN  [replay]  - uint16_t motor_failure_mask
+WARN  [replay]  - bool fd_roll
+WARN  [replay]  - bool fd_pitch
+WARN  [replay]  - bool fd_alt
+WARN  [replay]  - bool fd_ext
+WARN  [replay]  - bool fd_arm_escs
+WARN  [replay]  - bool fd_battery
+WARN  [replay]  - bool fd_imbalanced_prop
+WARN  [replay]  - bool fd_motor
+ERROR [replay]  - uint8_t[2] _padding0
+ERROR [replay] Formats for failsafe_flags don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint32_t mode_req_angular_velocity
+WARN  [replay]  - uint32_t mode_req_attitude
+WARN  [replay]  - uint32_t mode_req_local_alt
+WARN  [replay]  - uint32_t mode_req_local_position
+WARN  [replay]  - uint32_t mode_req_local_position_relaxed
+WARN  [replay]  - uint32_t mode_req_global_position
+ERROR [replay]  - uint32_t mode_req_global_position_relaxed
+WARN  [replay]  - uint32_t mode_req_mission
+WARN  [replay]  - uint32_t mode_req_offboard_signal
+WARN  [replay]  - uint32_t mode_req_home_position
+WARN  [replay]  - uint32_t mode_req_wind_and_flight_time_compliance
+WARN  [replay]  - uint32_t mode_req_prevent_arming
+WARN  [replay]  - uint32_t mode_req_manual_control
+WARN  [replay]  - uint32_t mode_req_other
+WARN  [replay]  - bool angular_velocity_invalid
+WARN  [replay]  - bool attitude_invalid
+WARN  [replay]  - bool local_altitude_invalid
+WARN  [replay]  - bool local_position_invalid
+WARN  [replay]  - bool local_position_invalid_relaxed
+WARN  [replay]  - bool local_velocity_invalid
+WARN  [replay]  - bool global_position_invalid
+ERROR [replay]  - bool global_position_invalid_relaxed
+WARN  [replay]  - bool auto_mission_missing
+WARN  [replay]  - bool offboard_control_signal_lost
+WARN  [replay]  - bool home_position_invalid
+WARN  [replay]  - bool manual_control_signal_lost
+WARN  [replay]  - bool gcs_connection_lost
+WARN  [replay]  - uint8_t battery_warning
+WARN  [replay]  - bool battery_low_remaining_time
+WARN  [replay]  - bool battery_unhealthy
+WARN  [replay]  - bool fd_critical_failure
+WARN  [replay]  - bool fd_esc_arming_failure
+WARN  [replay]  - bool fd_imbalanced_prop
+WARN  [replay]  - bool fd_motor_failure
+WARN  [replay]  - bool geofence_breached
+WARN  [replay]  - bool mission_failure
+WARN  [replay]  - bool vtol_fixed_wing_system_failure
+WARN  [replay]  - bool wind_limit_exceeded
+WARN  [replay]  - bool flight_time_limit_exceeded
+ERROR [replay]  - bool position_accuracy_low
+WARN  [replay]  - bool navigator_failure
+ERROR [replay]  - bool parachute_unhealthy
+ERROR [replay]  - uint8_t[4] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;uint32_t mode_req_angular_velocity;uint32_t mode_req_attitude;uint32_t mod
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint32_t mode_req_angular_velocity
+WARN  [replay]  - uint32_t mode_req_attitude
+WARN  [replay]  - uint32_t mode_req_local_alt
+WARN  [replay]  - uint32_t mode_req_local_position
+WARN  [replay]  - uint32_t mode_req_local_position_relaxed
+WARN  [replay]  - uint32_t mode_req_global_position
+WARN  [replay]  - uint32_t mode_req_mission
+WARN  [replay]  - uint32_t mode_req_offboard_signal
+WARN  [replay]  - uint32_t mode_req_home_position
+WARN  [replay]  - uint32_t mode_req_wind_and_flight_time_compliance
+WARN  [replay]  - uint32_t mode_req_prevent_arming
+WARN  [replay]  - uint32_t mode_req_manual_control
+WARN  [replay]  - uint32_t mode_req_other
+WARN  [replay]  - bool angular_velocity_invalid
+WARN  [replay]  - bool attitude_invalid
+WARN  [replay]  - bool local_altitude_invalid
+WARN  [replay]  - bool local_position_invalid
+WARN  [replay]  - bool local_position_invalid_relaxed
+WARN  [replay]  - bool local_velocity_invalid
+WARN  [replay]  - bool global_position_invalid
+WARN  [replay]  - bool auto_mission_missing
+WARN  [replay]  - bool offboard_control_signal_lost
+WARN  [replay]  - bool home_position_invalid
+WARN  [replay]  - bool manual_control_signal_lost
+WARN  [replay]  - bool gcs_connection_lost
+WARN  [replay]  - uint8_t battery_warning
+WARN  [replay]  - bool battery_low_remaining_time
+WARN  [replay]  - bool battery_unhealthy
+WARN  [replay]  - bool geofence_breached
+WARN  [replay]  - bool mission_failure
+WARN  [replay]  - bool vtol_fixed_wing_system_failure
+WARN  [replay]  - bool wind_limit_exceeded
+WARN  [replay]  - bool flight_time_limit_exceeded
+ERROR [replay]  - bool local_position_accuracy_low
+WARN  [replay]  - bool navigator_failure
+WARN  [replay]  - bool fd_critical_failure
+WARN  [replay]  - bool fd_esc_arming_failure
+WARN  [replay]  - bool fd_imbalanced_prop
+WARN  [replay]  - bool fd_motor_failure
+ERROR [replay]  - uint8_t[2] _padding0
+ERROR [replay] Formats for home_position don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - double lat
+WARN  [replay]  - double lon
+WARN  [replay]  - float alt
+WARN  [replay]  - float x
+WARN  [replay]  - float y
+WARN  [replay]  - float z
+ERROR [replay]  - float roll
+ERROR [replay]  - float pitch
+WARN  [replay]  - float yaw
+WARN  [replay]  - uint32_t update_count
+WARN  [replay]  - bool valid_alt
+WARN  [replay]  - bool valid_hpos
+WARN  [replay]  - bool valid_lpos
+WARN  [replay]  - bool manual_home
+WARN  [replay]  - uint8_t[4] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;double lat;double lon;float alt;float x;float y;float z;float yaw;uint32_t
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - double lat
+WARN  [replay]  - double lon
+WARN  [replay]  - float alt
+WARN  [replay]  - float x
+WARN  [replay]  - float y
+WARN  [replay]  - float z
+WARN  [replay]  - float yaw
+WARN  [replay]  - uint32_t update_count
+WARN  [replay]  - bool valid_alt
+WARN  [replay]  - bool valid_hpos
+WARN  [replay]  - bool valid_lpos
+WARN  [replay]  - bool manual_home
+WARN  [replay]  - uint8_t[4] _padding0
+ERROR [replay] Formats for input_rc don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_last_signal
+WARN  [replay]  - int32_t rssi
+WARN  [replay]  - float rssi_dbm
+WARN  [replay]  - uint16_t rc_lost_frame_count
+WARN  [replay]  - uint16_t rc_total_frame_count
+WARN  [replay]  - uint16_t rc_ppm_frame_length
+ERROR [replay]  - uint16_t rc_frame_rate
+WARN  [replay]  - uint16_t[18] values
+WARN  [replay]  - uint8_t channel_count
+WARN  [replay]  - bool rc_failsafe
+WARN  [replay]  - bool rc_lost
+WARN  [replay]  - uint8_t input_source
+WARN  [replay]  - int8_t link_quality
+ERROR [replay]  - int8_t link_snr
+ERROR [replay]  - uint8_t[6] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;uint64_t timestamp_last_signal;int32_t rssi;float rssi_dbm;uint16_t rc_los
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_last_signal
+WARN  [replay]  - int32_t rssi
+WARN  [replay]  - float rssi_dbm
+WARN  [replay]  - uint16_t rc_lost_frame_count
+WARN  [replay]  - uint16_t rc_total_frame_count
+WARN  [replay]  - uint16_t rc_ppm_frame_length
+WARN  [replay]  - uint16_t[18] values
+WARN  [replay]  - uint8_t channel_count
+WARN  [replay]  - bool rc_failsafe
+WARN  [replay]  - bool rc_lost
+WARN  [replay]  - uint8_t input_source
+WARN  [replay]  - int8_t link_quality
+ERROR [replay]  - uint8_t[1] _padding0
+ERROR [replay] Formats for launch_detection_status don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint8_t launch_detection_state
+ERROR [replay]  - bool selected_control_surface_disarmed
+ERROR [replay]  - uint8_t[6] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;uint8_t launch_detection_state;uint8_t[7] _padding0;
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint8_t launch_detection_state
+ERROR [replay]  - uint8_t[7] _padding0
+ERROR [replay] Formats for manual_control_switches don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - uint32_t switch_changes
+WARN  [replay]  - uint8_t mode_slot
+WARN  [replay]  - uint8_t arm_switch
+WARN  [replay]  - uint8_t return_switch
+WARN  [replay]  - uint8_t loiter_switch
+WARN  [replay]  - uint8_t offboard_switch
+WARN  [replay]  - uint8_t kill_switch
+ERROR [replay]  - uint8_t termination_switch
+WARN  [replay]  - uint8_t gear_switch
+WARN  [replay]  - uint8_t transition_switch
+WARN  [replay]  - uint8_t photo_switch
+WARN  [replay]  - uint8_t video_switch
+WARN  [replay]  - uint8_t engage_main_motor_switch
+WARN  [replay]  - uint8_t payload_power_switch
+ERROR [replay]  - uint8_t[7] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;uint64_t timestamp_sample;uint32_t switch_changes;uint8_t mode_slot;uint8_
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - uint32_t switch_changes
+WARN  [replay]  - uint8_t mode_slot
+WARN  [replay]  - uint8_t arm_switch
+WARN  [replay]  - uint8_t return_switch
+WARN  [replay]  - uint8_t loiter_switch
+WARN  [replay]  - uint8_t offboard_switch
+WARN  [replay]  - uint8_t kill_switch
+WARN  [replay]  - uint8_t gear_switch
+WARN  [replay]  - uint8_t transition_switch
+WARN  [replay]  - uint8_t photo_switch
+WARN  [replay]  - uint8_t video_switch
+WARN  [replay]  - uint8_t payload_power_switch
+WARN  [replay]  - uint8_t engage_main_motor_switch
+WARN  [replay] Topic npfg_status not found internally. Will ignore it
+ERROR [replay] Formats for px4io_status don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float voltage_v
+WARN  [replay]  - float rssi_v
+WARN  [replay]  - uint16_t free_memory_bytes
+WARN  [replay]  - uint16_t[8] pwm
+WARN  [replay]  - uint16_t[8] pwm_disarmed
+WARN  [replay]  - uint16_t[8] pwm_failsafe
+WARN  [replay]  - uint16_t[8] pwm_rate_hz
+WARN  [replay]  - uint16_t[18] raw_inputs
+WARN  [replay]  - bool status_arm_sync
+WARN  [replay]  - bool status_failsafe
+WARN  [replay]  - bool status_fmu_initialized
+WARN  [replay]  - bool status_fmu_ok
+WARN  [replay]  - bool status_init_ok
+WARN  [replay]  - bool status_outputs_armed
+WARN  [replay]  - bool status_raw_pwm
+WARN  [replay]  - bool status_rc_ok
+WARN  [replay]  - bool status_rc_dsm
+WARN  [replay]  - bool status_rc_ppm
+WARN  [replay]  - bool status_rc_sbus
+WARN  [replay]  - bool status_rc_st24
+WARN  [replay]  - bool status_rc_sumd
+WARN  [replay]  - bool status_safety_button_event
+WARN  [replay]  - bool alarm_pwm_error
+WARN  [replay]  - bool alarm_rc_lost
+WARN  [replay]  - bool arming_failsafe_custom
+WARN  [replay]  - bool arming_fmu_armed
+WARN  [replay]  - bool arming_fmu_prearmed
+WARN  [replay]  - bool arming_termination
+WARN  [replay]  - bool arming_io_arm_ok
+WARN  [replay]  - bool arming_lockdown
+WARN  [replay]  - bool arming_termination_failsafe
+WARN  [replay]  - uint8_t[3] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;float voltage_v;float rssi_v;uint16_t free_memory_bytes;uint16_t[8] pwm;ui
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float voltage_v
+WARN  [replay]  - float rssi_v
+WARN  [replay]  - uint16_t free_memory_bytes
+WARN  [replay]  - uint16_t[8] pwm
+WARN  [replay]  - uint16_t[8] pwm_disarmed
+WARN  [replay]  - uint16_t[8] pwm_failsafe
+WARN  [replay]  - uint16_t[8] pwm_rate_hz
+WARN  [replay]  - uint16_t[18] raw_inputs
+WARN  [replay]  - bool status_arm_sync
+WARN  [replay]  - bool status_failsafe
+WARN  [replay]  - bool status_fmu_initialized
+WARN  [replay]  - bool status_fmu_ok
+WARN  [replay]  - bool status_init_ok
+WARN  [replay]  - bool status_outputs_armed
+WARN  [replay]  - bool status_raw_pwm
+WARN  [replay]  - bool status_rc_ok
+WARN  [replay]  - bool status_rc_dsm
+WARN  [replay]  - bool status_rc_ppm
+WARN  [replay]  - bool status_rc_sbus
+WARN  [replay]  - bool status_rc_st24
+WARN  [replay]  - bool status_rc_sumd
+WARN  [replay]  - bool status_safety_button_event
+WARN  [replay]  - bool alarm_pwm_error
+WARN  [replay]  - bool alarm_rc_lost
+WARN  [replay]  - bool arming_failsafe_custom
+WARN  [replay]  - bool arming_fmu_armed
+WARN  [replay]  - bool arming_fmu_prearmed
+ERROR [replay]  - bool arming_force_failsafe
+WARN  [replay]  - bool arming_io_arm_ok
+WARN  [replay]  - bool arming_lockdown
+WARN  [replay]  - bool arming_termination_failsafe
+WARN  [replay]  - uint8_t[3] _padding0
+ERROR [replay] Formats for vehicle_attitude_setpoint don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float yaw_sp_move_rate
+WARN  [replay]  - float[4] q_d
+WARN  [replay]  - float[3] thrust_body
+WARN  [replay]  File format    : uint64_t timestamp;float yaw_sp_move_rate;float[4] q_d;float[3] thrust_body;bool reset_integr
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float yaw_sp_move_rate
+WARN  [replay]  - float[4] q_d
+WARN  [replay]  - float[3] thrust_body
+ERROR [replay]  - bool reset_integral
+ERROR [replay]  - bool fw_control_yaw_wheel
+ERROR [replay]  - uint8_t[6] _padding0
+ERROR [replay] Formats for vehicle_gps_position don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - double latitude_deg
+WARN  [replay]  - double longitude_deg
+WARN  [replay]  - double altitude_msl_m
+WARN  [replay]  - double altitude_ellipsoid_m
+WARN  [replay]  - uint64_t time_utc_usec
+WARN  [replay]  - uint32_t device_id
+WARN  [replay]  - float s_variance_m_s
+WARN  [replay]  - float c_variance_rad
+WARN  [replay]  - float eph
+WARN  [replay]  - float epv
+WARN  [replay]  - float hdop
+WARN  [replay]  - float vdop
+WARN  [replay]  - int32_t noise_per_ms
+WARN  [replay]  - int32_t jamming_indicator
+WARN  [replay]  - float vel_m_s
+WARN  [replay]  - float vel_n_m_s
+WARN  [replay]  - float vel_e_m_s
+WARN  [replay]  - float vel_d_m_s
+WARN  [replay]  - float cog_rad
+WARN  [replay]  - int32_t timestamp_time_relative
+ERROR [replay]  - uint32_t system_error
+WARN  [replay]  - float heading
+WARN  [replay]  - float heading_offset
+WARN  [replay]  - float heading_accuracy
+WARN  [replay]  - float rtcm_injection_rate
+ERROR [replay]  - float antenna_offset_x
+ERROR [replay]  - float antenna_offset_y
+ERROR [replay]  - float antenna_offset_z
+WARN  [replay]  - uint16_t automatic_gain_control
+WARN  [replay]  - uint8_t fix_type
+WARN  [replay]  - uint8_t jamming_state
+WARN  [replay]  - uint8_t spoofing_state
+ERROR [replay]  - uint8_t authentication_state
+WARN  [replay]  - bool vel_ned_valid
+WARN  [replay]  - uint8_t satellites_used
+WARN  [replay]  - uint8_t selected_rtcm_instance
+WARN  [replay]  - bool rtcm_crc_failed
+WARN  [replay]  - uint8_t rtcm_msg_used
+ERROR [replay]  - uint8_t[1] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;uint64_t timestamp_sample;double latitude_deg;double longitude_deg;double
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - double latitude_deg
+WARN  [replay]  - double longitude_deg
+WARN  [replay]  - double altitude_msl_m
+WARN  [replay]  - double altitude_ellipsoid_m
+WARN  [replay]  - uint64_t time_utc_usec
+WARN  [replay]  - uint32_t device_id
+WARN  [replay]  - float s_variance_m_s
+WARN  [replay]  - float c_variance_rad
+WARN  [replay]  - float eph
+WARN  [replay]  - float epv
+WARN  [replay]  - float hdop
+WARN  [replay]  - float vdop
+WARN  [replay]  - int32_t noise_per_ms
+WARN  [replay]  - int32_t jamming_indicator
+WARN  [replay]  - float vel_m_s
+WARN  [replay]  - float vel_n_m_s
+WARN  [replay]  - float vel_e_m_s
+WARN  [replay]  - float vel_d_m_s
+WARN  [replay]  - float cog_rad
+WARN  [replay]  - int32_t timestamp_time_relative
+WARN  [replay]  - float heading
+WARN  [replay]  - float heading_offset
+WARN  [replay]  - float heading_accuracy
+WARN  [replay]  - float rtcm_injection_rate
+WARN  [replay]  - uint16_t automatic_gain_control
+WARN  [replay]  - uint8_t fix_type
+WARN  [replay]  - uint8_t jamming_state
+WARN  [replay]  - uint8_t spoofing_state
+WARN  [replay]  - bool vel_ned_valid
+WARN  [replay]  - uint8_t satellites_used
+WARN  [replay]  - uint8_t selected_rtcm_instance
+WARN  [replay]  - bool rtcm_crc_failed
+WARN  [replay]  - uint8_t rtcm_msg_used
+ERROR [replay]  - uint8_t[2] _padding0
+ERROR [replay] Formats for vehicle_status don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t armed_time
+WARN  [replay]  - uint64_t takeoff_time
+WARN  [replay]  - uint64_t nav_state_timestamp
+WARN  [replay]  - uint32_t valid_nav_states_mask
+WARN  [replay]  - uint32_t can_set_nav_states_mask
+WARN  [replay]  - uint8_t arming_state
+WARN  [replay]  - uint8_t latest_arming_reason
+WARN  [replay]  - uint8_t latest_disarming_reason
+WARN  [replay]  - uint8_t nav_state_user_intention
+WARN  [replay]  - uint8_t nav_state
+WARN  [replay]  - uint8_t executor_in_charge
+ERROR [replay]  - uint8_t nav_state_display
+WARN  [replay]  - uint8_t hil_state
+WARN  [replay]  - uint8_t vehicle_type
+WARN  [replay]  - bool failsafe
+WARN  [replay]  - bool failsafe_and_user_took_over
+WARN  [replay]  - uint8_t failsafe_defer_state
+WARN  [replay]  - bool gcs_connection_lost
+WARN  [replay]  - uint8_t gcs_connection_lost_counter
+WARN  [replay]  - bool high_latency_data_link_lost
+WARN  [replay]  - bool is_vtol
+WARN  [replay]  - bool is_vtol_tailsitter
+WARN  [replay]  - bool in_transition_mode
+WARN  [replay]  - bool in_transition_to_fw
+WARN  [replay]  - uint8_t system_type
+WARN  [replay]  - uint8_t system_id
+WARN  [replay]  - uint8_t component_id
+WARN  [replay]  - bool safety_button_available
+WARN  [replay]  - bool safety_off
+WARN  [replay]  - bool power_input_valid
+WARN  [replay]  - bool usb_connected
+WARN  [replay]  - bool open_drone_id_system_present
+WARN  [replay]  - bool open_drone_id_system_healthy
+WARN  [replay]  - bool parachute_system_present
+WARN  [replay]  - bool parachute_system_healthy
+ERROR [replay]  - bool traffic_avoidance_system_present
+WARN  [replay]  - bool rc_calibration_in_progress
+WARN  [replay]  - bool calibration_enabled
+WARN  [replay]  - bool pre_flight_checks_pass
+WARN  [replay]  - uint8_t[6] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;uint64_t armed_time;uint64_t takeoff_time;uint64_t nav_state_timestamp;uin
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t armed_time
+WARN  [replay]  - uint64_t takeoff_time
+WARN  [replay]  - uint64_t nav_state_timestamp
+WARN  [replay]  - uint32_t valid_nav_states_mask
+WARN  [replay]  - uint32_t can_set_nav_states_mask
+ERROR [replay]  - uint16_t failure_detector_status
+WARN  [replay]  - uint8_t arming_state
+WARN  [replay]  - uint8_t latest_arming_reason
+WARN  [replay]  - uint8_t latest_disarming_reason
+WARN  [replay]  - uint8_t nav_state_user_intention
+WARN  [replay]  - uint8_t nav_state
+WARN  [replay]  - uint8_t executor_in_charge
+WARN  [replay]  - uint8_t hil_state
+WARN  [replay]  - uint8_t vehicle_type
+WARN  [replay]  - bool failsafe
+WARN  [replay]  - bool failsafe_and_user_took_over
+WARN  [replay]  - uint8_t failsafe_defer_state
+WARN  [replay]  - bool gcs_connection_lost
+WARN  [replay]  - uint8_t gcs_connection_lost_counter
+WARN  [replay]  - bool high_latency_data_link_lost
+WARN  [replay]  - bool is_vtol
+WARN  [replay]  - bool is_vtol_tailsitter
+WARN  [replay]  - bool in_transition_mode
+WARN  [replay]  - bool in_transition_to_fw
+WARN  [replay]  - uint8_t system_type
+WARN  [replay]  - uint8_t system_id
+WARN  [replay]  - uint8_t component_id
+WARN  [replay]  - bool safety_button_available
+WARN  [replay]  - bool safety_off
+WARN  [replay]  - bool power_input_valid
+WARN  [replay]  - bool usb_connected
+WARN  [replay]  - bool open_drone_id_system_present
+WARN  [replay]  - bool open_drone_id_system_healthy
+WARN  [replay]  - bool parachute_system_present
+WARN  [replay]  - bool parachute_system_healthy
+WARN  [replay]  - bool rc_calibration_in_progress
+WARN  [replay]  - bool calibration_enabled
+WARN  [replay]  - bool pre_flight_checks_pass
+WARN  [replay]  - uint8_t[6] _padding0
+ERROR [replay] Formats for control_allocator_status don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float[3] unallocated_torque
+WARN  [replay]  - float[3] unallocated_thrust
+WARN  [replay]  - uint16_t handled_motor_failure_mask
+ERROR [replay]  - uint16_t motor_stop_mask
+WARN  [replay]  - bool torque_setpoint_achieved
+WARN  [replay]  - bool thrust_setpoint_achieved
+WARN  [replay]  - int8_t[16] actuator_saturation
+ERROR [replay]  - uint8_t[2] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;float[3] unallocated_torque;float[3] unallocated_thrust;uint16_t handled_m
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float[3] unallocated_torque
+WARN  [replay]  - float[3] unallocated_thrust
+WARN  [replay]  - uint16_t handled_motor_failure_mask
+WARN  [replay]  - bool torque_setpoint_achieved
+WARN  [replay]  - bool thrust_setpoint_achieved
+WARN  [replay]  - int8_t[16] actuator_saturation
+ERROR [replay]  - uint8_t[4] _padding0
+ERROR [replay] Formats for control_allocator_status don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float[3] unallocated_torque
+WARN  [replay]  - float[3] unallocated_thrust
+WARN  [replay]  - uint16_t handled_motor_failure_mask
+ERROR [replay]  - uint16_t motor_stop_mask
+WARN  [replay]  - bool torque_setpoint_achieved
+WARN  [replay]  - bool thrust_setpoint_achieved
+WARN  [replay]  - int8_t[16] actuator_saturation
+ERROR [replay]  - uint8_t[2] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;float[3] unallocated_torque;float[3] unallocated_thrust;uint16_t handled_m
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float[3] unallocated_torque
+WARN  [replay]  - float[3] unallocated_thrust
+WARN  [replay]  - uint16_t handled_motor_failure_mask
+WARN  [replay]  - bool torque_setpoint_achieved
+WARN  [replay]  - bool thrust_setpoint_achieved
+WARN  [replay]  - int8_t[16] actuator_saturation
+ERROR [replay]  - uint8_t[4] _padding0
+ERROR [replay] Formats for rate_ctrl_status don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float rollspeed_integ
+WARN  [replay]  - float pitchspeed_integ
+WARN  [replay]  - float yawspeed_integ
+ERROR [replay]  - uint8_t[4] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;float rollspeed_integ;float pitchspeed_integ;float yawspeed_integ;float wh
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float rollspeed_integ
+WARN  [replay]  - float pitchspeed_integ
+WARN  [replay]  - float yawspeed_integ
+ERROR [replay]  - float wheel_rate_integ
+ERROR [replay] Formats for telemetry_status don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float data_rate
+WARN  [replay]  - float rate_multiplier
+WARN  [replay]  - float tx_rate_avg
+WARN  [replay]  - float tx_error_rate_avg
+WARN  [replay]  - uint32_t tx_message_count
+WARN  [replay]  - uint32_t tx_buffer_overruns
+WARN  [replay]  - float rx_rate_avg
+WARN  [replay]  - uint32_t rx_message_count
+WARN  [replay]  - uint32_t rx_message_lost_count
+WARN  [replay]  - uint32_t rx_buffer_overruns
+WARN  [replay]  - uint32_t rx_parse_errors
+WARN  [replay]  - uint32_t rx_packet_drop_count
+WARN  [replay]  - float rx_message_lost_rate
+WARN  [replay]  - uint8_t type
+WARN  [replay]  - uint8_t mode
+WARN  [replay]  - bool flow_control
+WARN  [replay]  - bool forwarding
+WARN  [replay]  - bool mavlink_v2
+WARN  [replay]  - bool ftp
+WARN  [replay]  - uint8_t streams
+WARN  [replay]  - bool heartbeat_type_antenna_tracker
+WARN  [replay]  - bool heartbeat_type_gcs
+WARN  [replay]  - bool heartbeat_type_onboard_controller
+WARN  [replay]  - bool heartbeat_type_gimbal
+WARN  [replay]  - bool heartbeat_type_adsb
+ERROR [replay]  - bool heartbeat_type_flarm
+WARN  [replay]  - bool heartbeat_type_camera
+WARN  [replay]  - bool heartbeat_type_parachute
+WARN  [replay]  - bool heartbeat_type_open_drone_id
+WARN  [replay]  - bool heartbeat_component_telemetry_radio
+WARN  [replay]  - bool heartbeat_component_log
+WARN  [replay]  - bool heartbeat_component_osd
+WARN  [replay]  - bool heartbeat_component_vio
+WARN  [replay]  - bool heartbeat_component_pairing_manager
+WARN  [replay]  - bool heartbeat_component_udp_bridge
+WARN  [replay]  - bool heartbeat_component_uart_bridge
+WARN  [replay]  - bool open_drone_id_system_healthy
+WARN  [replay]  - bool parachute_system_healthy
+ERROR [replay]  - uint8_t[3] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;float data_rate;float rate_multiplier;float tx_rate_avg;float tx_error_rat
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float data_rate
+WARN  [replay]  - float rate_multiplier
+WARN  [replay]  - float tx_rate_avg
+WARN  [replay]  - float tx_error_rate_avg
+WARN  [replay]  - uint32_t tx_message_count
+WARN  [replay]  - uint32_t tx_buffer_overruns
+WARN  [replay]  - float rx_rate_avg
+WARN  [replay]  - uint32_t rx_message_count
+WARN  [replay]  - uint32_t rx_message_lost_count
+WARN  [replay]  - uint32_t rx_buffer_overruns
+WARN  [replay]  - uint32_t rx_parse_errors
+WARN  [replay]  - uint32_t rx_packet_drop_count
+WARN  [replay]  - float rx_message_lost_rate
+WARN  [replay]  - uint8_t type
+WARN  [replay]  - uint8_t mode
+WARN  [replay]  - bool flow_control
+WARN  [replay]  - bool forwarding
+WARN  [replay]  - bool mavlink_v2
+WARN  [replay]  - bool ftp
+WARN  [replay]  - uint8_t streams
+WARN  [replay]  - bool heartbeat_type_antenna_tracker
+WARN  [replay]  - bool heartbeat_type_gcs
+WARN  [replay]  - bool heartbeat_type_onboard_controller
+WARN  [replay]  - bool heartbeat_type_gimbal
+WARN  [replay]  - bool heartbeat_type_adsb
+WARN  [replay]  - bool heartbeat_type_camera
+WARN  [replay]  - bool heartbeat_type_parachute
+WARN  [replay]  - bool heartbeat_type_open_drone_id
+WARN  [replay]  - bool heartbeat_component_telemetry_radio
+WARN  [replay]  - bool heartbeat_component_log
+WARN  [replay]  - bool heartbeat_component_osd
+WARN  [replay]  - bool heartbeat_component_vio
+WARN  [replay]  - bool heartbeat_component_pairing_manager
+WARN  [replay]  - bool heartbeat_component_udp_bridge
+WARN  [replay]  - bool heartbeat_component_uart_bridge
+WARN  [replay]  - bool open_drone_id_system_healthy
+WARN  [replay]  - bool parachute_system_healthy
+ERROR [replay]  - uint8_t[4] _padding0
+ERROR [replay] Formats for telemetry_status don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float data_rate
+WARN  [replay]  - float rate_multiplier
+WARN  [replay]  - float tx_rate_avg
+WARN  [replay]  - float tx_error_rate_avg
+WARN  [replay]  - uint32_t tx_message_count
+WARN  [replay]  - uint32_t tx_buffer_overruns
+WARN  [replay]  - float rx_rate_avg
+WARN  [replay]  - uint32_t rx_message_count
+WARN  [replay]  - uint32_t rx_message_lost_count
+WARN  [replay]  - uint32_t rx_buffer_overruns
+WARN  [replay]  - uint32_t rx_parse_errors
+WARN  [replay]  - uint32_t rx_packet_drop_count
+WARN  [replay]  - float rx_message_lost_rate
+WARN  [replay]  - uint8_t type
+WARN  [replay]  - uint8_t mode
+WARN  [replay]  - bool flow_control
+WARN  [replay]  - bool forwarding
+WARN  [replay]  - bool mavlink_v2
+WARN  [replay]  - bool ftp
+WARN  [replay]  - uint8_t streams
+WARN  [replay]  - bool heartbeat_type_antenna_tracker
+WARN  [replay]  - bool heartbeat_type_gcs
+WARN  [replay]  - bool heartbeat_type_onboard_controller
+WARN  [replay]  - bool heartbeat_type_gimbal
+WARN  [replay]  - bool heartbeat_type_adsb
+ERROR [replay]  - bool heartbeat_type_flarm
+WARN  [replay]  - bool heartbeat_type_camera
+WARN  [replay]  - bool heartbeat_type_parachute
+WARN  [replay]  - bool heartbeat_type_open_drone_id
+WARN  [replay]  - bool heartbeat_component_telemetry_radio
+WARN  [replay]  - bool heartbeat_component_log
+WARN  [replay]  - bool heartbeat_component_osd
+WARN  [replay]  - bool heartbeat_component_vio
+WARN  [replay]  - bool heartbeat_component_pairing_manager
+WARN  [replay]  - bool heartbeat_component_udp_bridge
+WARN  [replay]  - bool heartbeat_component_uart_bridge
+WARN  [replay]  - bool open_drone_id_system_healthy
+WARN  [replay]  - bool parachute_system_healthy
+ERROR [replay]  - uint8_t[3] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;float data_rate;float rate_multiplier;float tx_rate_avg;float tx_error_rat
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float data_rate
+WARN  [replay]  - float rate_multiplier
+WARN  [replay]  - float tx_rate_avg
+WARN  [replay]  - float tx_error_rate_avg
+WARN  [replay]  - uint32_t tx_message_count
+WARN  [replay]  - uint32_t tx_buffer_overruns
+WARN  [replay]  - float rx_rate_avg
+WARN  [replay]  - uint32_t rx_message_count
+WARN  [replay]  - uint32_t rx_message_lost_count
+WARN  [replay]  - uint32_t rx_buffer_overruns
+WARN  [replay]  - uint32_t rx_parse_errors
+WARN  [replay]  - uint32_t rx_packet_drop_count
+WARN  [replay]  - float rx_message_lost_rate
+WARN  [replay]  - uint8_t type
+WARN  [replay]  - uint8_t mode
+WARN  [replay]  - bool flow_control
+WARN  [replay]  - bool forwarding
+WARN  [replay]  - bool mavlink_v2
+WARN  [replay]  - bool ftp
+WARN  [replay]  - uint8_t streams
+WARN  [replay]  - bool heartbeat_type_antenna_tracker
+WARN  [replay]  - bool heartbeat_type_gcs
+WARN  [replay]  - bool heartbeat_type_onboard_controller
+WARN  [replay]  - bool heartbeat_type_gimbal
+WARN  [replay]  - bool heartbeat_type_adsb
+WARN  [replay]  - bool heartbeat_type_camera
+WARN  [replay]  - bool heartbeat_type_parachute
+WARN  [replay]  - bool heartbeat_type_open_drone_id
+WARN  [replay]  - bool heartbeat_component_telemetry_radio
+WARN  [replay]  - bool heartbeat_component_log
+WARN  [replay]  - bool heartbeat_component_osd
+WARN  [replay]  - bool heartbeat_component_vio
+WARN  [replay]  - bool heartbeat_component_pairing_manager
+WARN  [replay]  - bool heartbeat_component_udp_bridge
+WARN  [replay]  - bool heartbeat_component_uart_bridge
+WARN  [replay]  - bool open_drone_id_system_healthy
+WARN  [replay]  - bool parachute_system_healthy
+ERROR [replay]  - uint8_t[4] _padding0
+ERROR [replay] Formats for estimator_status_flags don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - uint32_t control_status_changes
+WARN  [replay]  - uint32_t fault_status_changes
+WARN  [replay]  - bool cs_tilt_align
+WARN  [replay]  - bool cs_yaw_align
+WARN  [replay]  - bool cs_gnss_pos
+WARN  [replay]  - bool cs_opt_flow
+WARN  [replay]  - bool cs_mag_hdg
+WARN  [replay]  - bool cs_mag_3d
+WARN  [replay]  - bool cs_mag_dec
+WARN  [replay]  - bool cs_in_air
+WARN  [replay]  - bool cs_wind
+WARN  [replay]  - bool cs_baro_hgt
+WARN  [replay]  - bool cs_rng_hgt
+WARN  [replay]  - bool cs_gps_hgt
+WARN  [replay]  - bool cs_ev_pos
+WARN  [replay]  - bool cs_ev_yaw
+WARN  [replay]  - bool cs_ev_hgt
+WARN  [replay]  - bool cs_fuse_beta
+WARN  [replay]  - bool cs_mag_field_disturbed
+WARN  [replay]  - bool cs_fixed_wing
+WARN  [replay]  - bool cs_mag_fault
+WARN  [replay]  - bool cs_fuse_aspd
+WARN  [replay]  - bool cs_gnd_effect
+WARN  [replay]  - bool cs_rng_stuck
+WARN  [replay]  - bool cs_gnss_yaw
+WARN  [replay]  - bool cs_mag_aligned_in_flight
+WARN  [replay]  - bool cs_ev_vel
+WARN  [replay]  - bool cs_synthetic_mag_z
+WARN  [replay]  - bool cs_vehicle_at_rest
+WARN  [replay]  - bool cs_gnss_yaw_fault
+WARN  [replay]  - bool cs_rng_fault
+WARN  [replay]  - bool cs_inertial_dead_reckoning
+WARN  [replay]  - bool cs_wind_dead_reckoning
+WARN  [replay]  - bool cs_rng_kin_consistent
+WARN  [replay]  - bool cs_fake_pos
+WARN  [replay]  - bool cs_fake_hgt
+WARN  [replay]  - bool cs_gravity_vector
+WARN  [replay]  - bool cs_mag
+WARN  [replay]  - bool cs_ev_yaw_fault
+WARN  [replay]  - bool cs_mag_heading_consistent
+WARN  [replay]  - bool cs_aux_gpos
+WARN  [replay]  - bool cs_rng_terrain
+WARN  [replay]  - bool cs_opt_flow_terrain
+WARN  [replay]  - bool cs_valid_fake_pos
+WARN  [replay]  - bool cs_constant_pos
+WARN  [replay]  - bool cs_baro_fault
+WARN  [replay]  - bool cs_gnss_vel
+ERROR [replay]  - bool cs_gnss_fault
+ERROR [replay]  - bool cs_yaw_manual
+ERROR [replay]  - bool cs_gnss_hgt_fault
+ERROR [replay]  - bool cs_in_transition
+ERROR [replay]  - bool cs_heading_observable
+WARN  [replay]  - bool fs_bad_mag_x
+WARN  [replay]  - bool fs_bad_mag_y
+WARN  [replay]  - bool fs_bad_mag_z
+WARN  [replay]  - bool fs_bad_hdg
+WARN  [replay]  - bool fs_bad_mag_decl
+WARN  [replay]  - bool fs_bad_airspeed
+WARN  [replay]  - bool fs_bad_sideslip
+WARN  [replay]  - bool fs_bad_optflow_x
+WARN  [replay]  - bool fs_bad_optflow_y
+WARN  [replay]  - bool fs_bad_acc_vertical
+WARN  [replay]  - bool fs_bad_acc_clipping
+ERROR [replay]  - uint8_t[3] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;uint64_t timestamp_sample;uint32_t control_status_changes;uint32_t fault_s
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - uint32_t control_status_changes
+WARN  [replay]  - uint32_t fault_status_changes
+ERROR [replay]  - uint32_t innovation_fault_status_changes
+WARN  [replay]  - bool cs_tilt_align
+WARN  [replay]  - bool cs_yaw_align
+WARN  [replay]  - bool cs_gnss_pos
+WARN  [replay]  - bool cs_opt_flow
+WARN  [replay]  - bool cs_mag_hdg
+WARN  [replay]  - bool cs_mag_3d
+WARN  [replay]  - bool cs_mag_dec
+WARN  [replay]  - bool cs_in_air
+WARN  [replay]  - bool cs_wind
+WARN  [replay]  - bool cs_baro_hgt
+WARN  [replay]  - bool cs_rng_hgt
+WARN  [replay]  - bool cs_gps_hgt
+WARN  [replay]  - bool cs_ev_pos
+WARN  [replay]  - bool cs_ev_yaw
+WARN  [replay]  - bool cs_ev_hgt
+WARN  [replay]  - bool cs_fuse_beta
+WARN  [replay]  - bool cs_mag_field_disturbed
+WARN  [replay]  - bool cs_fixed_wing
+WARN  [replay]  - bool cs_mag_fault
+WARN  [replay]  - bool cs_fuse_aspd
+WARN  [replay]  - bool cs_gnd_effect
+WARN  [replay]  - bool cs_rng_stuck
+WARN  [replay]  - bool cs_gnss_yaw
+WARN  [replay]  - bool cs_mag_aligned_in_flight
+WARN  [replay]  - bool cs_ev_vel
+WARN  [replay]  - bool cs_synthetic_mag_z
+WARN  [replay]  - bool cs_vehicle_at_rest
+WARN  [replay]  - bool cs_gnss_yaw_fault
+WARN  [replay]  - bool cs_rng_fault
+WARN  [replay]  - bool cs_inertial_dead_reckoning
+WARN  [replay]  - bool cs_wind_dead_reckoning
+WARN  [replay]  - bool cs_rng_kin_consistent
+WARN  [replay]  - bool cs_fake_pos
+WARN  [replay]  - bool cs_fake_hgt
+WARN  [replay]  - bool cs_gravity_vector
+WARN  [replay]  - bool cs_mag
+WARN  [replay]  - bool cs_ev_yaw_fault
+WARN  [replay]  - bool cs_mag_heading_consistent
+WARN  [replay]  - bool cs_aux_gpos
+WARN  [replay]  - bool cs_rng_terrain
+WARN  [replay]  - bool cs_opt_flow_terrain
+WARN  [replay]  - bool cs_valid_fake_pos
+WARN  [replay]  - bool cs_constant_pos
+WARN  [replay]  - bool cs_baro_fault
+WARN  [replay]  - bool cs_gnss_vel
+WARN  [replay]  - bool fs_bad_mag_x
+WARN  [replay]  - bool fs_bad_mag_y
+WARN  [replay]  - bool fs_bad_mag_z
+WARN  [replay]  - bool fs_bad_hdg
+WARN  [replay]  - bool fs_bad_mag_decl
+WARN  [replay]  - bool fs_bad_airspeed
+WARN  [replay]  - bool fs_bad_sideslip
+WARN  [replay]  - bool fs_bad_optflow_x
+WARN  [replay]  - bool fs_bad_optflow_y
+WARN  [replay]  - bool fs_bad_acc_vertical
+WARN  [replay]  - bool fs_bad_acc_clipping
+ERROR [replay]  - bool reject_hor_vel
+ERROR [replay]  - bool reject_ver_vel
+ERROR [replay]  - bool reject_hor_pos
+ERROR [replay]  - bool reject_ver_pos
+ERROR [replay]  - bool reject_yaw
+ERROR [replay]  - bool reject_airspeed
+ERROR [replay]  - bool reject_sideslip
+ERROR [replay]  - bool reject_hagl
+ERROR [replay]  - bool reject_optflow_x
+ERROR [replay]  - bool reject_optflow_y
+ERROR [replay]  - uint8_t[2] _padding0
+ERROR [replay] Formats for estimator_status_flags don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - uint32_t control_status_changes
+WARN  [replay]  - uint32_t fault_status_changes
+WARN  [replay]  - bool cs_tilt_align
+WARN  [replay]  - bool cs_yaw_align
+WARN  [replay]  - bool cs_gnss_pos
+WARN  [replay]  - bool cs_opt_flow
+WARN  [replay]  - bool cs_mag_hdg
+WARN  [replay]  - bool cs_mag_3d
+WARN  [replay]  - bool cs_mag_dec
+WARN  [replay]  - bool cs_in_air
+WARN  [replay]  - bool cs_wind
+WARN  [replay]  - bool cs_baro_hgt
+WARN  [replay]  - bool cs_rng_hgt
+WARN  [replay]  - bool cs_gps_hgt
+WARN  [replay]  - bool cs_ev_pos
+WARN  [replay]  - bool cs_ev_yaw
+WARN  [replay]  - bool cs_ev_hgt
+WARN  [replay]  - bool cs_fuse_beta
+WARN  [replay]  - bool cs_mag_field_disturbed
+WARN  [replay]  - bool cs_fixed_wing
+WARN  [replay]  - bool cs_mag_fault
+WARN  [replay]  - bool cs_fuse_aspd
+WARN  [replay]  - bool cs_gnd_effect
+WARN  [replay]  - bool cs_rng_stuck
+WARN  [replay]  - bool cs_gnss_yaw
+WARN  [replay]  - bool cs_mag_aligned_in_flight
+WARN  [replay]  - bool cs_ev_vel
+WARN  [replay]  - bool cs_synthetic_mag_z
+WARN  [replay]  - bool cs_vehicle_at_rest
+WARN  [replay]  - bool cs_gnss_yaw_fault
+WARN  [replay]  - bool cs_rng_fault
+WARN  [replay]  - bool cs_inertial_dead_reckoning
+WARN  [replay]  - bool cs_wind_dead_reckoning
+WARN  [replay]  - bool cs_rng_kin_consistent
+WARN  [replay]  - bool cs_fake_pos
+WARN  [replay]  - bool cs_fake_hgt
+WARN  [replay]  - bool cs_gravity_vector
+WARN  [replay]  - bool cs_mag
+WARN  [replay]  - bool cs_ev_yaw_fault
+WARN  [replay]  - bool cs_mag_heading_consistent
+WARN  [replay]  - bool cs_aux_gpos
+WARN  [replay]  - bool cs_rng_terrain
+WARN  [replay]  - bool cs_opt_flow_terrain
+WARN  [replay]  - bool cs_valid_fake_pos
+WARN  [replay]  - bool cs_constant_pos
+WARN  [replay]  - bool cs_baro_fault
+WARN  [replay]  - bool cs_gnss_vel
+ERROR [replay]  - bool cs_gnss_fault
+ERROR [replay]  - bool cs_yaw_manual
+ERROR [replay]  - bool cs_gnss_hgt_fault
+ERROR [replay]  - bool cs_in_transition
+ERROR [replay]  - bool cs_heading_observable
+WARN  [replay]  - bool fs_bad_mag_x
+WARN  [replay]  - bool fs_bad_mag_y
+WARN  [replay]  - bool fs_bad_mag_z
+WARN  [replay]  - bool fs_bad_hdg
+WARN  [replay]  - bool fs_bad_mag_decl
+WARN  [replay]  - bool fs_bad_airspeed
+WARN  [replay]  - bool fs_bad_sideslip
+WARN  [replay]  - bool fs_bad_optflow_x
+WARN  [replay]  - bool fs_bad_optflow_y
+WARN  [replay]  - bool fs_bad_acc_vertical
+WARN  [replay]  - bool fs_bad_acc_clipping
+ERROR [replay]  - uint8_t[3] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;uint64_t timestamp_sample;uint32_t control_status_changes;uint32_t fault_s
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - uint32_t control_status_changes
+WARN  [replay]  - uint32_t fault_status_changes
+ERROR [replay]  - uint32_t innovation_fault_status_changes
+WARN  [replay]  - bool cs_tilt_align
+WARN  [replay]  - bool cs_yaw_align
+WARN  [replay]  - bool cs_gnss_pos
+WARN  [replay]  - bool cs_opt_flow
+WARN  [replay]  - bool cs_mag_hdg
+WARN  [replay]  - bool cs_mag_3d
+WARN  [replay]  - bool cs_mag_dec
+WARN  [replay]  - bool cs_in_air
+WARN  [replay]  - bool cs_wind
+WARN  [replay]  - bool cs_baro_hgt
+WARN  [replay]  - bool cs_rng_hgt
+WARN  [replay]  - bool cs_gps_hgt
+WARN  [replay]  - bool cs_ev_pos
+WARN  [replay]  - bool cs_ev_yaw
+WARN  [replay]  - bool cs_ev_hgt
+WARN  [replay]  - bool cs_fuse_beta
+WARN  [replay]  - bool cs_mag_field_disturbed
+WARN  [replay]  - bool cs_fixed_wing
+WARN  [replay]  - bool cs_mag_fault
+WARN  [replay]  - bool cs_fuse_aspd
+WARN  [replay]  - bool cs_gnd_effect
+WARN  [replay]  - bool cs_rng_stuck
+WARN  [replay]  - bool cs_gnss_yaw
+WARN  [replay]  - bool cs_mag_aligned_in_flight
+WARN  [replay]  - bool cs_ev_vel
+WARN  [replay]  - bool cs_synthetic_mag_z
+WARN  [replay]  - bool cs_vehicle_at_rest
+WARN  [replay]  - bool cs_gnss_yaw_fault
+WARN  [replay]  - bool cs_rng_fault
+WARN  [replay]  - bool cs_inertial_dead_reckoning
+WARN  [replay]  - bool cs_wind_dead_reckoning
+WARN  [replay]  - bool cs_rng_kin_consistent
+WARN  [replay]  - bool cs_fake_pos
+WARN  [replay]  - bool cs_fake_hgt
+WARN  [replay]  - bool cs_gravity_vector
+WARN  [replay]  - bool cs_mag
+WARN  [replay]  - bool cs_ev_yaw_fault
+WARN  [replay]  - bool cs_mag_heading_consistent
+WARN  [replay]  - bool cs_aux_gpos
+WARN  [replay]  - bool cs_rng_terrain
+WARN  [replay]  - bool cs_opt_flow_terrain
+WARN  [replay]  - bool cs_valid_fake_pos
+WARN  [replay]  - bool cs_constant_pos
+WARN  [replay]  - bool cs_baro_fault
+WARN  [replay]  - bool cs_gnss_vel
+WARN  [replay]  - bool fs_bad_mag_x
+WARN  [replay]  - bool fs_bad_mag_y
+WARN  [replay]  - bool fs_bad_mag_z
+WARN  [replay]  - bool fs_bad_hdg
+WARN  [replay]  - bool fs_bad_mag_decl
+WARN  [replay]  - bool fs_bad_airspeed
+WARN  [replay]  - bool fs_bad_sideslip
+WARN  [replay]  - bool fs_bad_optflow_x
+WARN  [replay]  - bool fs_bad_optflow_y
+WARN  [replay]  - bool fs_bad_acc_vertical
+WARN  [replay]  - bool fs_bad_acc_clipping
+ERROR [replay]  - bool reject_hor_vel
+ERROR [replay]  - bool reject_ver_vel
+ERROR [replay]  - bool reject_hor_pos
+ERROR [replay]  - bool reject_ver_pos
+ERROR [replay]  - bool reject_yaw
+ERROR [replay]  - bool reject_airspeed
+ERROR [replay]  - bool reject_sideslip
+ERROR [replay]  - bool reject_hagl
+ERROR [replay]  - bool reject_optflow_x
+ERROR [replay]  - bool reject_optflow_y
+ERROR [replay]  - uint8_t[2] _padding0
+ERROR [replay] Formats for estimator_status_flags don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - uint32_t control_status_changes
+WARN  [replay]  - uint32_t fault_status_changes
+WARN  [replay]  - bool cs_tilt_align
+WARN  [replay]  - bool cs_yaw_align
+WARN  [replay]  - bool cs_gnss_pos
+WARN  [replay]  - bool cs_opt_flow
+WARN  [replay]  - bool cs_mag_hdg
+WARN  [replay]  - bool cs_mag_3d
+WARN  [replay]  - bool cs_mag_dec
+WARN  [replay]  - bool cs_in_air
+WARN  [replay]  - bool cs_wind
+WARN  [replay]  - bool cs_baro_hgt
+WARN  [replay]  - bool cs_rng_hgt
+WARN  [replay]  - bool cs_gps_hgt
+WARN  [replay]  - bool cs_ev_pos
+WARN  [replay]  - bool cs_ev_yaw
+WARN  [replay]  - bool cs_ev_hgt
+WARN  [replay]  - bool cs_fuse_beta
+WARN  [replay]  - bool cs_mag_field_disturbed
+WARN  [replay]  - bool cs_fixed_wing
+WARN  [replay]  - bool cs_mag_fault
+WARN  [replay]  - bool cs_fuse_aspd
+WARN  [replay]  - bool cs_gnd_effect
+WARN  [replay]  - bool cs_rng_stuck
+WARN  [replay]  - bool cs_gnss_yaw
+WARN  [replay]  - bool cs_mag_aligned_in_flight
+WARN  [replay]  - bool cs_ev_vel
+WARN  [replay]  - bool cs_synthetic_mag_z
+WARN  [replay]  - bool cs_vehicle_at_rest
+WARN  [replay]  - bool cs_gnss_yaw_fault
+WARN  [replay]  - bool cs_rng_fault
+WARN  [replay]  - bool cs_inertial_dead_reckoning
+WARN  [replay]  - bool cs_wind_dead_reckoning
+WARN  [replay]  - bool cs_rng_kin_consistent
+WARN  [replay]  - bool cs_fake_pos
+WARN  [replay]  - bool cs_fake_hgt
+WARN  [replay]  - bool cs_gravity_vector
+WARN  [replay]  - bool cs_mag
+WARN  [replay]  - bool cs_ev_yaw_fault
+WARN  [replay]  - bool cs_mag_heading_consistent
+WARN  [replay]  - bool cs_aux_gpos
+WARN  [replay]  - bool cs_rng_terrain
+WARN  [replay]  - bool cs_opt_flow_terrain
+WARN  [replay]  - bool cs_valid_fake_pos
+WARN  [replay]  - bool cs_constant_pos
+WARN  [replay]  - bool cs_baro_fault
+WARN  [replay]  - bool cs_gnss_vel
+ERROR [replay]  - bool cs_gnss_fault
+ERROR [replay]  - bool cs_yaw_manual
+ERROR [replay]  - bool cs_gnss_hgt_fault
+ERROR [replay]  - bool cs_in_transition
+ERROR [replay]  - bool cs_heading_observable
+WARN  [replay]  - bool fs_bad_mag_x
+WARN  [replay]  - bool fs_bad_mag_y
+WARN  [replay]  - bool fs_bad_mag_z
+WARN  [replay]  - bool fs_bad_hdg
+WARN  [replay]  - bool fs_bad_mag_decl
+WARN  [replay]  - bool fs_bad_airspeed
+WARN  [replay]  - bool fs_bad_sideslip
+WARN  [replay]  - bool fs_bad_optflow_x
+WARN  [replay]  - bool fs_bad_optflow_y
+WARN  [replay]  - bool fs_bad_acc_vertical
+WARN  [replay]  - bool fs_bad_acc_clipping
+ERROR [replay]  - uint8_t[3] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;uint64_t timestamp_sample;uint32_t control_status_changes;uint32_t fault_s
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - uint32_t control_status_changes
+WARN  [replay]  - uint32_t fault_status_changes
+ERROR [replay]  - uint32_t innovation_fault_status_changes
+WARN  [replay]  - bool cs_tilt_align
+WARN  [replay]  - bool cs_yaw_align
+WARN  [replay]  - bool cs_gnss_pos
+WARN  [replay]  - bool cs_opt_flow
+WARN  [replay]  - bool cs_mag_hdg
+WARN  [replay]  - bool cs_mag_3d
+WARN  [replay]  - bool cs_mag_dec
+WARN  [replay]  - bool cs_in_air
+WARN  [replay]  - bool cs_wind
+WARN  [replay]  - bool cs_baro_hgt
+WARN  [replay]  - bool cs_rng_hgt
+WARN  [replay]  - bool cs_gps_hgt
+WARN  [replay]  - bool cs_ev_pos
+WARN  [replay]  - bool cs_ev_yaw
+WARN  [replay]  - bool cs_ev_hgt
+WARN  [replay]  - bool cs_fuse_beta
+WARN  [replay]  - bool cs_mag_field_disturbed
+WARN  [replay]  - bool cs_fixed_wing
+WARN  [replay]  - bool cs_mag_fault
+WARN  [replay]  - bool cs_fuse_aspd
+WARN  [replay]  - bool cs_gnd_effect
+WARN  [replay]  - bool cs_rng_stuck
+WARN  [replay]  - bool cs_gnss_yaw
+WARN  [replay]  - bool cs_mag_aligned_in_flight
+WARN  [replay]  - bool cs_ev_vel
+WARN  [replay]  - bool cs_synthetic_mag_z
+WARN  [replay]  - bool cs_vehicle_at_rest
+WARN  [replay]  - bool cs_gnss_yaw_fault
+WARN  [replay]  - bool cs_rng_fault
+WARN  [replay]  - bool cs_inertial_dead_reckoning
+WARN  [replay]  - bool cs_wind_dead_reckoning
+WARN  [replay]  - bool cs_rng_kin_consistent
+WARN  [replay]  - bool cs_fake_pos
+WARN  [replay]  - bool cs_fake_hgt
+WARN  [replay]  - bool cs_gravity_vector
+WARN  [replay]  - bool cs_mag
+WARN  [replay]  - bool cs_ev_yaw_fault
+WARN  [replay]  - bool cs_mag_heading_consistent
+WARN  [replay]  - bool cs_aux_gpos
+WARN  [replay]  - bool cs_rng_terrain
+WARN  [replay]  - bool cs_opt_flow_terrain
+WARN  [replay]  - bool cs_valid_fake_pos
+WARN  [replay]  - bool cs_constant_pos
+WARN  [replay]  - bool cs_baro_fault
+WARN  [replay]  - bool cs_gnss_vel
+WARN  [replay]  - bool fs_bad_mag_x
+WARN  [replay]  - bool fs_bad_mag_y
+WARN  [replay]  - bool fs_bad_mag_z
+WARN  [replay]  - bool fs_bad_hdg
+WARN  [replay]  - bool fs_bad_mag_decl
+WARN  [replay]  - bool fs_bad_airspeed
+WARN  [replay]  - bool fs_bad_sideslip
+WARN  [replay]  - bool fs_bad_optflow_x
+WARN  [replay]  - bool fs_bad_optflow_y
+WARN  [replay]  - bool fs_bad_acc_vertical
+WARN  [replay]  - bool fs_bad_acc_clipping
+ERROR [replay]  - bool reject_hor_vel
+ERROR [replay]  - bool reject_ver_vel
+ERROR [replay]  - bool reject_hor_pos
+ERROR [replay]  - bool reject_ver_pos
+ERROR [replay]  - bool reject_yaw
+ERROR [replay]  - bool reject_airspeed
+ERROR [replay]  - bool reject_sideslip
+ERROR [replay]  - bool reject_hagl
+ERROR [replay]  - bool reject_optflow_x
+ERROR [replay]  - bool reject_optflow_y
+ERROR [replay]  - uint8_t[2] _padding0
+ERROR [replay] Formats for battery_status don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float voltage_v
+WARN  [replay]  - float current_a
+WARN  [replay]  - float current_average_a
+WARN  [replay]  - float discharged_mah
+WARN  [replay]  - float remaining
+WARN  [replay]  - float scale
+WARN  [replay]  - float time_remaining_s
+WARN  [replay]  - float temperature
+WARN  [replay]  - float[14] voltage_cell_v
+WARN  [replay]  - float max_cell_voltage_delta
+WARN  [replay]  - float full_charge_capacity_wh
+WARN  [replay]  - float remaining_capacity_wh
+WARN  [replay]  - float nominal_voltage
+WARN  [replay]  - float internal_resistance_estimate
+WARN  [replay]  - float ocv_estimate
+WARN  [replay]  - float ocv_estimate_filtered
+WARN  [replay]  - float volt_based_soc_estimate
+WARN  [replay]  - float voltage_prediction
+WARN  [replay]  - float prediction_error
+WARN  [replay]  - float estimation_covariance_norm
+WARN  [replay]  - uint16_t capacity
+WARN  [replay]  - uint16_t cycle_count
+WARN  [replay]  - uint16_t average_time_to_empty
+WARN  [replay]  - uint16_t manufacture_date
+WARN  [replay]  - uint16_t state_of_health
+WARN  [replay]  - uint16_t max_error
+WARN  [replay]  - uint16_t interface_error
+WARN  [replay]  - uint16_t faults
+WARN  [replay]  - uint16_t over_discharge_count
+WARN  [replay]  - bool connected
+WARN  [replay]  - uint8_t cell_count
+WARN  [replay]  - uint8_t source
+WARN  [replay]  - uint8_t priority
+WARN  [replay]  - uint8_t id
+WARN  [replay]  - bool is_powering_off
+WARN  [replay]  - bool is_required
+WARN  [replay]  - uint8_t warning
+ERROR [replay]  - uint8_t[2] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;float voltage_v;float current_a;float current_average_a;float discharged_m
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - float voltage_v
+WARN  [replay]  - float current_a
+WARN  [replay]  - float current_average_a
+WARN  [replay]  - float discharged_mah
+WARN  [replay]  - float remaining
+WARN  [replay]  - float scale
+WARN  [replay]  - float time_remaining_s
+WARN  [replay]  - float temperature
+WARN  [replay]  - float[14] voltage_cell_v
+WARN  [replay]  - float max_cell_voltage_delta
+WARN  [replay]  - float full_charge_capacity_wh
+WARN  [replay]  - float remaining_capacity_wh
+WARN  [replay]  - float nominal_voltage
+WARN  [replay]  - float internal_resistance_estimate
+WARN  [replay]  - float ocv_estimate
+WARN  [replay]  - float ocv_estimate_filtered
+WARN  [replay]  - float volt_based_soc_estimate
+WARN  [replay]  - float voltage_prediction
+WARN  [replay]  - float prediction_error
+WARN  [replay]  - float estimation_covariance_norm
+WARN  [replay]  - uint16_t capacity
+WARN  [replay]  - uint16_t cycle_count
+WARN  [replay]  - uint16_t average_time_to_empty
+ERROR [replay]  - uint16_t serial_number
+WARN  [replay]  - uint16_t manufacture_date
+WARN  [replay]  - uint16_t state_of_health
+WARN  [replay]  - uint16_t max_error
+WARN  [replay]  - uint16_t interface_error
+WARN  [replay]  - uint16_t faults
+WARN  [replay]  - uint16_t over_discharge_count
+WARN  [replay]  - bool connected
+WARN  [replay]  - uint8_t cell_count
+WARN  [replay]  - uint8_t source
+WARN  [replay]  - uint8_t priority
+WARN  [replay]  - uint8_t id
+WARN  [replay]  - bool is_powering_off
+WARN  [replay]  - bool is_required
+WARN  [replay]  - uint8_t warning
+ERROR [replay] Formats for sensor_gps don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - double latitude_deg
+WARN  [replay]  - double longitude_deg
+WARN  [replay]  - double altitude_msl_m
+WARN  [replay]  - double altitude_ellipsoid_m
+WARN  [replay]  - uint64_t time_utc_usec
+WARN  [replay]  - uint32_t device_id
+WARN  [replay]  - float s_variance_m_s
+WARN  [replay]  - float c_variance_rad
+WARN  [replay]  - float eph
+WARN  [replay]  - float epv
+WARN  [replay]  - float hdop
+WARN  [replay]  - float vdop
+WARN  [replay]  - int32_t noise_per_ms
+WARN  [replay]  - int32_t jamming_indicator
+WARN  [replay]  - float vel_m_s
+WARN  [replay]  - float vel_n_m_s
+WARN  [replay]  - float vel_e_m_s
+WARN  [replay]  - float vel_d_m_s
+WARN  [replay]  - float cog_rad
+WARN  [replay]  - int32_t timestamp_time_relative
+ERROR [replay]  - uint32_t system_error
+WARN  [replay]  - float heading
+WARN  [replay]  - float heading_offset
+WARN  [replay]  - float heading_accuracy
+WARN  [replay]  - float rtcm_injection_rate
+ERROR [replay]  - float antenna_offset_x
+ERROR [replay]  - float antenna_offset_y
+ERROR [replay]  - float antenna_offset_z
+WARN  [replay]  - uint16_t automatic_gain_control
+WARN  [replay]  - uint8_t fix_type
+WARN  [replay]  - uint8_t jamming_state
+WARN  [replay]  - uint8_t spoofing_state
+ERROR [replay]  - uint8_t authentication_state
+WARN  [replay]  - bool vel_ned_valid
+WARN  [replay]  - uint8_t satellites_used
+WARN  [replay]  - uint8_t selected_rtcm_instance
+WARN  [replay]  - bool rtcm_crc_failed
+WARN  [replay]  - uint8_t rtcm_msg_used
+ERROR [replay]  - uint8_t[1] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;uint64_t timestamp_sample;double latitude_deg;double longitude_deg;double
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - double latitude_deg
+WARN  [replay]  - double longitude_deg
+WARN  [replay]  - double altitude_msl_m
+WARN  [replay]  - double altitude_ellipsoid_m
+WARN  [replay]  - uint64_t time_utc_usec
+WARN  [replay]  - uint32_t device_id
+WARN  [replay]  - float s_variance_m_s
+WARN  [replay]  - float c_variance_rad
+WARN  [replay]  - float eph
+WARN  [replay]  - float epv
+WARN  [replay]  - float hdop
+WARN  [replay]  - float vdop
+WARN  [replay]  - int32_t noise_per_ms
+WARN  [replay]  - int32_t jamming_indicator
+WARN  [replay]  - float vel_m_s
+WARN  [replay]  - float vel_n_m_s
+WARN  [replay]  - float vel_e_m_s
+WARN  [replay]  - float vel_d_m_s
+WARN  [replay]  - float cog_rad
+WARN  [replay]  - int32_t timestamp_time_relative
+WARN  [replay]  - float heading
+WARN  [replay]  - float heading_offset
+WARN  [replay]  - float heading_accuracy
+WARN  [replay]  - float rtcm_injection_rate
+WARN  [replay]  - uint16_t automatic_gain_control
+WARN  [replay]  - uint8_t fix_type
+WARN  [replay]  - uint8_t jamming_state
+WARN  [replay]  - uint8_t spoofing_state
+WARN  [replay]  - bool vel_ned_valid
+WARN  [replay]  - uint8_t satellites_used
+WARN  [replay]  - uint8_t selected_rtcm_instance
+WARN  [replay]  - bool rtcm_crc_failed
+WARN  [replay]  - uint8_t rtcm_msg_used
+ERROR [replay]  - uint8_t[2] _padding0
+ERROR [replay] Formats for sensor_gps don't match. Will ignore it.
+WARN  [replay]  Internal format:
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - double latitude_deg
+WARN  [replay]  - double longitude_deg
+WARN  [replay]  - double altitude_msl_m
+WARN  [replay]  - double altitude_ellipsoid_m
+WARN  [replay]  - uint64_t time_utc_usec
+WARN  [replay]  - uint32_t device_id
+WARN  [replay]  - float s_variance_m_s
+WARN  [replay]  - float c_variance_rad
+WARN  [replay]  - float eph
+WARN  [replay]  - float epv
+WARN  [replay]  - float hdop
+WARN  [replay]  - float vdop
+WARN  [replay]  - int32_t noise_per_ms
+WARN  [replay]  - int32_t jamming_indicator
+WARN  [replay]  - float vel_m_s
+WARN  [replay]  - float vel_n_m_s
+WARN  [replay]  - float vel_e_m_s
+WARN  [replay]  - float vel_d_m_s
+WARN  [replay]  - float cog_rad
+WARN  [replay]  - int32_t timestamp_time_relative
+ERROR [replay]  - uint32_t system_error
+WARN  [replay]  - float heading
+WARN  [replay]  - float heading_offset
+WARN  [replay]  - float heading_accuracy
+WARN  [replay]  - float rtcm_injection_rate
+ERROR [replay]  - float antenna_offset_x
+ERROR [replay]  - float antenna_offset_y
+ERROR [replay]  - float antenna_offset_z
+WARN  [replay]  - uint16_t automatic_gain_control
+WARN  [replay]  - uint8_t fix_type
+WARN  [replay]  - uint8_t jamming_state
+WARN  [replay]  - uint8_t spoofing_state
+ERROR [replay]  - uint8_t authentication_state
+WARN  [replay]  - bool vel_ned_valid
+WARN  [replay]  - uint8_t satellites_used
+WARN  [replay]  - uint8_t selected_rtcm_instance
+WARN  [replay]  - bool rtcm_crc_failed
+WARN  [replay]  - uint8_t rtcm_msg_used
+ERROR [replay]  - uint8_t[1] _padding0
+WARN  [replay]  File format    : uint64_t timestamp;uint64_t timestamp_sample;double latitude_deg;double longitude_deg;double
+WARN  [replay]  - uint64_t timestamp
+WARN  [replay]  - uint64_t timestamp_sample
+WARN  [replay]  - double latitude_deg
+WARN  [replay]  - double longitude_deg
+WARN  [replay]  - double altitude_msl_m
+WARN  [replay]  - double altitude_ellipsoid_m
+WARN  [replay]  - uint64_t time_utc_usec
+WARN  [replay]  - uint32_t device_id
+WARN  [replay]  - float s_variance_m_s
+WARN  [replay]  - float c_variance_rad
+WARN  [replay]  - float eph
+WARN  [replay]  - float epv
+WARN  [replay]  - float hdop
+WARN  [replay]  - float vdop
+WARN  [replay]  - int32_t noise_per_ms
+WARN  [replay]  - int32_t jamming_indicator
+WARN  [replay]  - float vel_m_s
+WARN  [replay]  - float vel_n_m_s
+WARN  [replay]  - float vel_e_m_s
+WARN  [replay]  - float vel_d_m_s
+WARN  [replay]  - float cog_rad
+WARN  [replay]  - int32_t timestamp_time_relative
+WARN  [replay]  - float heading
+WARN  [replay]  - float heading_offset
+WARN  [replay]  - float heading_accuracy
+WARN  [replay]  - float rtcm_injection_rate
+WARN  [replay]  - uint16_t automatic_gain_control
+WARN  [replay]  - uint8_t fix_type
+WARN  [replay]  - uint8_t jamming_state
+WARN  [replay]  - uint8_t spoofing_state
+WARN  [replay]  - bool vel_ned_valid
+WARN  [replay]  - uint8_t satellites_used
+WARN  [replay]  - uint8_t selected_rtcm_instance
+WARN  [replay]  - bool rtcm_crc_failed
+WARN  [replay]  - uint8_t rtcm_msg_used
+ERROR [replay]  - uint8_t[2] _padding0
+ERROR [replay] Dropout in replayed log, 160 ms
+INFO  [replay] Replay done (published 144298 msgs, 44.067 s)
+INFO  [replay]
+INFO  [replay] /!\ Approximate replay (ekf2_timestamps not found)
+
+INFO  [replay] Topic, Num Published (Num approximate timestamp found):
+INFO  [replay] airspeed: 718 (718)
+INFO  [replay] sensor_combined: 143582 (0)
+INFO  [replay] vehicle_air_data: 3591 (3591)
+INFO  [replay] vehicle_magnetometer: 1437 (1437)
+INFO  [logger] closed logfile, bytes written: 25320787
+Powering off NOW.Exiting NOW.
+[100%] Built target none
