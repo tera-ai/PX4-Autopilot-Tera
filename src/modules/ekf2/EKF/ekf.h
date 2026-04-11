@@ -30,7 +30,6 @@
  * POSSIBILITY OF SUCH DAMAGE.
  *
  ****************************************************************************/
-
 /**
  * @file ekf.h
  * Class for core functions for ekf attitude and position estimator.

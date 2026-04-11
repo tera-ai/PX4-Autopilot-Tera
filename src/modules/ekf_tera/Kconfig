@@ -1,0 +1,15 @@
+menuconfig MODULES_EKF_TERA
+	bool "ekf_tera"
+	default n
+	depends on MODULES_EKF2
+	depends on EKF2_EXTERNAL_VISION
+	depends on EKF2_BAROMETER
+	depends on EKF2_MAGNETOMETER
+	---help---
+		GPS-denied estimation lane for the Tera Platform.
+		Runs an independent EKF instance configured for external vision fusion
+		without GPS. Publishes to estimator_* topics for logging and comparison
+		with the primary EKF2 lane.
+
+		Requires EKF2 to be enabled (for the ecl EKF library sources) and
+		external vision, barometer, and magnetometer support to be compiled in.

@@ -1,0 +1,103 @@
+module_name: ekf_tera
+
+parameters:
+    - group: EKF Tera
+      definitions:
+
+        EKFT_PRIMARY:
+            description:
+                short: Lane switch — promote ekf_tera to primary estimator
+                long: |
+                    When set to 0 (default), ekf_tera runs in background mode
+                    and publishes only to estimator_* topics (for logging and
+                    comparison with EKF2).
+
+                    When set to 1, ekf_tera additionally publishes to
+                    vehicle_attitude, vehicle_local_position, etc. — the topics
+                    that the flight controller reads. This makes ekf_tera the
+                    active estimation source.
+
+                    IMPORTANT: Stop EKF2 first (ekf2 stop) before setting this
+                    to 1. Running both modules in primary mode simultaneously
+                    causes interleaved data on vehicle_* topics.
+
+                    The switch is rejected if ekf_tera does not have valid
+                    horizontal position (i.e. EV corrections must be active).
+            type: int32
+            default: 0
+            min: 0
+            max: 1
+
+        EKFT_EVP_NOISE:
+            description:
+                short: External vision position noise
+                long: |
+                    Minimum observation noise for external vision position
+                    measurements. If the EV message provides variance data
+                    and EKF2_EV_NOISE_MD=0, the actual noise used will be
+                    max(this value, message variance). Otherwise this value
+                    is used directly.
+            type: float
+            default: 0.1
+            min: 0.01
+            max: 10.0
+            unit: m
+            decimal: 2
+
+        EKFT_EVA_NOISE:
+            description:
+                short: External vision attitude noise
+                long: |
+                    Minimum observation noise for external vision attitude
+                    (orientation / yaw) measurements.
+            type: float
+            default: 0.1
+            min: 0.01
+            max: 1.0
+            unit: rad
+            decimal: 2
+
+        EKFT_EV_DELAY:
+            description:
+                short: External vision measurement delay
+                long: |
+                    Time delay between the image capture on the Jetson camera
+                    and when the vision correction arrives at PX4 via MAVROS.
+                    This accounts for the full pipeline latency:
+                    capture → map-matching → ROS2 → MAVROS → MAVLink → PX4.
+                    Typical values: 50-150 ms for a well-optimized pipeline,
+                    up to 300 ms for complex map-matching.
+            type: float
+            default: 100.0
+            min: 0.0
+            max: 500.0
+            unit: ms
+            decimal: 0
+
+        EKFT_MAG_NOISE:
+            description:
+                short: Magnetometer heading noise
+                long: |
+                    Observation noise for magnetometer heading fusion.
+                    Higher values make the EKF trust the mag less, which is
+                    appropriate in urban environments with magnetic distortion.
+            type: float
+            default: 0.5
+            min: 0.01
+            max: 3.0
+            unit: rad
+            decimal: 2
+
+        EKFT_BARO_NOISE:
+            description:
+                short: Barometer height noise
+                long: |
+                    Observation noise for barometer height measurements.
+                    The barometer serves as the primary height reference
+                    until EV vertical position fusion is enabled.
+            type: float
+            default: 3.5
+            min: 0.1
+            max: 15.0
+            unit: m
+            decimal: 1
